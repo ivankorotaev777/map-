@@ -40,8 +40,18 @@ const tileY = (lat, z) => { const r = lat * Math.PI / 180;
   const page = await (await browser.newContext({ locale: 'ru-RU', viewport: { width: 1400, height: 1000 } })).newPage();
   await page.goto(PAGE, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForTimeout(9000);   // anti-bot redirect + the map iframe need a moment
-  const frame = page.frames().find(f => f.url().includes('pvz-map.ozon.com'));
-  if (!frame) { console.error('Map iframe not found — the page layout changed.'); process.exit(1); }
+  let frame = page.frames().find(f => f.url().includes('pvz-map.ozon.com'));
+  for (let i = 0; !frame && i < 6; i++) {   // a slow machine may need longer than 9 s
+    await page.waitForTimeout(5000);
+    frame = page.frames().find(f => f.url().includes('pvz-map.ozon.com'));
+  }
+  if (!frame) {
+    // Say what the browser was shown instead, so "blocked as a robot" and "layout changed"
+    // can be told apart from the log.
+    const text = (await page.evaluate(() => document.body ? document.body.innerText : '').catch(() => '')).replace(/\s+/g, ' ').slice(0, 300);
+    console.error(`Map iframe not found. Page: ${page.url()} | title: ${await page.title().catch(() => '?')} | text: ${text}`);
+    process.exit(1);
+  }
 
   // Download tiles from inside the map's own page, six at a time, retrying failures.
   const getTiles = async (tiles, z) => {
