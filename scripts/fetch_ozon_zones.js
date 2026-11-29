@@ -33,7 +33,9 @@ const tileY = (lat, z) => { const r = lat * Math.PI / 180;
   return Math.floor((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * 2 ** z); };
 
 (async () => {
-  const browser = await chromium.launch({ headless: true, channel: 'chrome',
+  // OZON_HEADED=1 opens a real window (under xvfb on a server) — a fallback for when the
+  // anti-bot check turns headless Chrome away.
+  const browser = await chromium.launch({ headless: !process.env.OZON_HEADED, channel: 'chrome',
                                           args: ['--disable-blink-features=AutomationControlled'] });
   const page = await (await browser.newContext({ locale: 'ru-RU', viewport: { width: 1400, height: 1000 } })).newPage();
   await page.goto(PAGE, { waitUntil: 'domcontentloaded', timeout: 60000 });
