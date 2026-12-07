@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "attribution": "Каталог новостроек — yangiuylar.uz",
  "source": "yangiuylar.uz API, region_id 13 (Toshkent viloyati) + 12 (Toshkent shahri)",
- "fetched": "2026-10-05",
+ "fetched": "2026-12-07",
  "features": [
   {
    "type": "Feature",
@@ -35,7 +35,7 @@
     "price_m2": 14000000,
     "price_min_m2": null,
     "room_mix": {
-     "1": 11,
+     "1": 10,
      "2": 2,
      "3": 1
     },
@@ -98,6 +98,80 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.244439,
+     41.351453
+    ]
+   },
+   "properties": {
+    "yu_id": 380,
+    "slug": "darvoza-380",
+    "name": "Darvoza",
+    "developer": "Bashkent",
+    "developer_id": 228,
+    "developer_phone": "+998 78 148 55 55",
+    "phone": "+998 78 148 55 55",
+    "telegram": "https://t.me/bashkent_tjm",
+    "district": "Алмазарский район",
+    "address": "Olmazor tumani, Yangi olmazor ko’chasi",
+    "completion": "2028",
+    "completion_date": "2028-03-20",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 900,
+    "floors": 13,
+    "apartments_for_sale": null,
+    "price_m2": 13000000,
+    "price_min_m2": 13000000,
+    "room_mix": {
+     "1": 2,
+     "2": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Chorsu bozori",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Мемориальный комплекс",
+      "category_id": 27,
+      "name": "Хазрати Имам",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Ресторан",
+      "category_id": 20,
+      "name": "Bosphorus Family Restaurant",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Тинчлик",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": 10,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/darvoza-380",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.205194,
      41.344913
     ]
@@ -125,7 +199,7 @@
     "price_min_m2": 13000000,
     "room_mix": {
      "1": 1,
-     "2": 2,
+     "2": 3,
      "3": 5
     },
     "is_commercial": false,
@@ -283,12 +357,12 @@
    "properties": {
     "yu_id": 323,
     "slug": "nrg-jomiy-323",
-    "name": "NRG Jomiy",
+    "name": "NRG-BI Jomiy",
     "developer": "NRG-BI",
     "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "http://t.me/nrgbi_official_bot",
     "district": "Алмазарский район",
     "address": "г. Ташкент, Алмазарский район",
     "completion": "2027",
@@ -299,8 +373,8 @@
     "apartments": 635,
     "floors": 12,
     "apartments_for_sale": null,
-    "price_m2": 14730000,
-    "price_min_m2": 14730000,
+    "price_m2": 17586000,
+    "price_min_m2": null,
     "room_mix": {
      "1": 3,
      "2": 5,
@@ -308,7 +382,7 @@
      "4+": 5
     },
     "is_commercial": false,
-    "verified": false,
+    "verified": true,
     "nearby": [
      {
       "category": "Парк",
@@ -509,6 +583,81 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.256332,
+     41.353024
+    ]
+   },
+   "properties": {
+    "yu_id": 359,
+    "slug": "usta-359",
+    "name": "Usta",
+    "developer": "Bashkent",
+    "developer_id": 228,
+    "developer_phone": "+998 78 148 55 55",
+    "phone": "+998 78 148 55 55",
+    "telegram": "https://t.me/bashkent_tjm",
+    "district": "Алмазарский район",
+    "address": "ул. Уста Ширин, 117",
+    "completion": "2027",
+    "completion_date": "2027-08-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 500,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 13000000,
+    "price_min_m2": 13000000,
+    "room_mix": {
+     "1": 2,
+     "2": 5,
+     "3": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Mega Planet",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Шахристан",
+      "minutes": 8,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "EcoBazar Беруний",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Чорсу базар",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 8,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/usta-359",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.251736,
      41.353558
     ]
@@ -590,100 +739,6 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/yaqinlar-264",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     69.245933,
-     41.355663
-    ]
-   },
-   "properties": {
-    "yu_id": 265,
-    "slug": "stroitelnyj-torgovyj-centr-jomiy-mall-265",
-    "name": "Строительный торговый центр «Jomiy Mall»",
-    "developer": "The Pirzada Group",
-    "developer_id": 173,
-    "developer_phone": "+998 90 133 30 33",
-    "phone": "+998 90 133 30 33",
-    "telegram": "https://t.me/ThePirzadaGroup",
-    "district": "Алмазарский район",
-    "address": "г. Ташкент, Алмазарский район, улица Уста Ширин, 125А",
-    "completion": "2026",
-    "completion_date": "2026-06-01",
-    "year": 2026,
-    "status": "done",
-    "recent": true,
-    "apartments": 270,
-    "floors": 4,
-    "apartments_for_sale": null,
-    "price_m2": 24400000,
-    "price_min_m2": null,
-    "room_mix": {
-     "1": 23
-    },
-    "is_commercial": true,
-    "verified": false,
-    "nearby": [
-     {
-      "category": "Торговый центр",
-      "category_id": 2,
-      "name": "ТРЦ Riviera",
-      "minutes": 8,
-      "on_foot": true
-     },
-     {
-      "category": "Мечеть",
-      "category_id": 9,
-      "name": "Исломобод",
-      "minutes": 5,
-      "on_foot": true
-     },
-     {
-      "category": "Ресторан",
-      "category_id": 20,
-      "name": "Azur",
-      "minutes": 7,
-      "on_foot": true
-     },
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Парк победы",
-      "minutes": 6,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Korzinka",
-      "minutes": 4,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Makro",
-      "minutes": 8,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Беруни",
-      "minutes": 10,
-      "on_foot": true
-     }
-    ],
-    "declared_retail_min": 4,
-    "declared_metro_min": 10,
-    "area": "город",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/stroitelnyj-torgovyj-centr-jomiy-mall-265",
     "coord_approx": false
    }
   },
@@ -840,6 +895,88 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/shirin-hayot-220",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.2857,
+     41.3058
+    ]
+   },
+   "properties": {
+    "yu_id": 375,
+    "slug": "agalarov-residence-375",
+    "name": "Agalarov Residence",
+    "developer": "Agalarov Development",
+    "developer_id": 243,
+    "developer_phone": "+998 71 215 55 55",
+    "phone": "+998 71 215 55 55",
+    "telegram": "https://t.me/agalarovresidencetashkent",
+    "district": "Мирабадский район",
+    "address": "Mirobod tumani, Yaxyo G’ulomov va Istiqbol ko’chalari kesishmasida. Fransiya elchixonasi yonida",
+    "completion": "2028",
+    "completion_date": "2028-12-25",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 21,
+    "apartments_for_sale": null,
+    "price_m2": 36000000,
+    "price_min_m2": 36000000,
+    "room_mix": {
+     "1": 5,
+     "2": 2,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Международный Аэропорт",
+      "category_id": 10,
+      "name": "Международный Аэропорт",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 2,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Westminister",
+      "minutes": 3,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Эко Парк",
+      "minutes": 6,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Сквер Амира Темура",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 2,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/agalarov-residence-375",
     "coord_approx": false
    }
   },
@@ -1260,6 +1397,73 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.277994,
+     41.288497
+    ]
+   },
+   "properties": {
+    "yu_id": 373,
+    "slug": "mirabad-square-373",
+    "name": "Mirabad Square",
+    "developer": "Apex development",
+    "developer_id": 241,
+    "developer_phone": "+998 55 055 55 55",
+    "phone": "+998 55 055 55 55",
+    "telegram": "https://t.me/apex_development",
+    "district": "Мирабадский район",
+    "address": "Toshkent sh, Mirobod tumani Avliyo-Ota ko‘chasi, 124",
+    "completion": "2027",
+    "completion_date": "2027-12-21",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 3300,
+    "floors": 26,
+    "apartments_for_sale": null,
+    "price_m2": 30000000,
+    "price_min_m2": 30000000,
+    "room_mix": {
+     "2": 3,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Ташкент",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Мирабадский рынок",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Вокзал",
+      "category_id": 35,
+      "name": "Северный вокзал",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/mirabad-square-373",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.297542,
      41.293184
     ]
@@ -1288,8 +1492,8 @@
     "room_mix": {
      "1": 2,
      "2": 3,
-     "3": 1,
-     "4+": 4
+     "3": 2,
+     "4+": 3
     },
     "is_commercial": false,
     "verified": true,
@@ -1343,12 +1547,12 @@
    "properties": {
     "yu_id": 318,
     "slug": "nrg-meros-318",
-    "name": "NRG Meros",
+    "name": "NRG-BI Meros",
     "developer": "NRG-BI",
     "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
     "district": "Мирабадский район",
     "address": "г. Ташкент, Мирабадский район, махаллинский сход граждан Инокобод",
     "completion": "2026",
@@ -1359,8 +1563,8 @@
     "apartments": 882,
     "floors": 16,
     "apartments_for_sale": null,
-    "price_m2": 18500000,
-    "price_min_m2": 18500000,
+    "price_m2": 19121000,
+    "price_min_m2": null,
     "room_mix": {
      "1": 5,
      "2": 5,
@@ -1368,7 +1572,7 @@
      "4+": 5
     },
     "is_commercial": false,
-    "verified": false,
+    "verified": true,
     "nearby": [
      {
       "category": "Торговый центр",
@@ -1678,7 +1882,7 @@
     "completion": "2026",
     "completion_date": "2026-11-19",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 1055,
     "floors": 12,
@@ -1820,6 +2024,75 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.2949,
+     41.280515
+    ]
+   },
+   "properties": {
+    "yu_id": 348,
+    "slug": "sunrise-city-348",
+    "name": "Sunrise City",
+    "developer": "DN Group",
+    "developer_id": 207,
+    "developer_phone": "+998 77 244 55 55",
+    "phone": "+998 77 244 55 55",
+    "telegram": "https://t.me/dn_groupuzbekistan",
+    "district": "Мирабадский район",
+    "address": "Toshkent shahri, Mirobod tumani, 8-mart va Surxon ko'chalari kesishmasida",
+    "completion": "2027",
+    "completion_date": "2027-12-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 792,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 14800000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 5,
+     "2": 6,
+     "3": 2,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Международный Аэропорт",
+      "category_id": 10,
+      "name": "Международный Аэропорт",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Школа",
+      "category_id": 19,
+      "name": "57 Школа",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Ташкент",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": 7,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/sunrise-city-348",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.276349,
      41.300629
     ]
@@ -1838,7 +2111,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 162,
     "floors": 13,
@@ -2083,91 +2356,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.319316,
-     41.32838
-    ]
-   },
-   "properties": {
-    "yu_id": 218,
-    "slug": "brooklyn-218",
-    "name": "Brooklyn",
-    "developer": "Marokand's SKY",
-    "developer_id": 148,
-    "developer_phone": "+998 93 818 05 23",
-    "phone": "+998 78 133 88 88",
-    "telegram": "https://t.me/JKBrooklyn",
-    "district": "Мирзо-Улугбекский район",
-    "address": "г. Ташкент, Мирзо-Улугбекский район, улица Сайрам, 92",
-    "completion": "2029",
-    "completion_date": "2029-01-01",
-    "year": 2029,
-    "status": "done",
-    "recent": true,
-    "apartments": 232,
-    "floors": 18,
-    "apartments_for_sale": null,
-    "price_m2": 14000000,
-    "price_min_m2": null,
-    "room_mix": {},
-    "is_commercial": false,
-    "verified": false,
-    "nearby": [
-     {
-      "category": "Университет",
-      "category_id": 14,
-      "name": "Westminister",
-      "minutes": 12,
-      "on_foot": true
-     },
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Ботанический сад",
-      "minutes": 9,
-      "on_foot": true
-     },
-     {
-      "category": "Фитнес",
-      "category_id": 13,
-      "name": "Befit",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Ресторан",
-      "category_id": 20,
-      "name": "Bon!",
-      "minutes": 7,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Буюк Ипак Йули",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Ресторан",
-      "category_id": 20,
-      "name": "The Choyxona",
-      "minutes": 6,
-      "on_foot": true
-     }
-    ],
-    "declared_retail_min": null,
-    "declared_metro_min": 10,
-    "area": "город",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/brooklyn-218",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      69.40136,
      41.33037
     ]
@@ -2335,86 +2523,58 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.322408,
-     41.321991
+     69.356697,
+     41.322144
     ]
    },
    "properties": {
-    "yu_id": 66,
-    "slug": "ipak-yo'li-66",
-    "name": "Ipak Yo’li",
-    "developer": "Ipak Yo’li",
-    "developer_id": 36,
-    "developer_phone": "+998 90 882 88 88",
-    "phone": "+998 90 882 88 88",
-    "telegram": "@Ipakyolimanager",
+    "yu_id": 361,
+    "slug": "lola-361",
+    "name": "Lola",
+    "developer": "Makani",
+    "developer_id": 229,
+    "developer_phone": "+998 55 555 55 05",
+    "phone": "+998 55 555 55 05",
+    "telegram": "",
     "district": "Мирзо-Улугбекский район",
-    "address": "г. Ташкент ,Мирзо Улугбекский район, улица Мирзо Улугбек, 42",
-    "completion": "2026",
-    "completion_date": "2026-12-31",
-    "year": 2026,
-    "status": "done",
+    "address": "Mirzo Ulug’bek tumani, Qorasuv dahasi, 6-mavze, 47-uy.",
+    "completion": "2027",
+    "completion_date": "2027-12-10",
+    "year": 2027,
+    "status": "building",
     "recent": true,
-    "apartments": 120,
-    "floors": 11,
+    "apartments": 0,
+    "floors": 5,
     "apartments_for_sale": null,
     "price_m2": null,
-    "price_min_m2": 20000000,
+    "price_min_m2": null,
     "room_mix": {
-     "1": 6,
-     "2": 4
+     "2": 3,
+     "3": 3
     },
     "is_commercial": false,
     "verified": false,
     "nearby": [
      {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Ботанический сад",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Базар",
-      "category_id": 4,
-      "name": "Алайский рынок",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Ашхабад парк",
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Буюк Ипак Йули",
       "minutes": 8,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Korzinka",
-      "minutes": 3,
       "on_foot": true
      },
      {
       "category": "Базар",
       "category_id": 4,
       "name": "Паркентский Рынок",
-      "minutes": 5,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Буюк Ипак Йули",
-      "minutes": 3,
+      "minutes": 10,
       "on_foot": true
      }
     ],
-    "declared_retail_min": 3,
-    "declared_metro_min": 3,
+    "declared_retail_min": 10,
+    "declared_metro_min": 8,
     "area": "город",
     "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/ipak-yo'li-66",
+    "url": "https://yangiuylar.uz/novostroyka/lola-361",
     "coord_approx": false
    }
   },
@@ -2423,76 +2583,73 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.4078,
-     41.324466
+     69.408115,
+     41.333756
     ]
    },
    "properties": {
-    "yu_id": 320,
-    "slug": "maftun-makon-320",
-    "name": "Maftun Makon",
-    "developer": "NRG-BI",
-    "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "yu_id": 369,
+    "slug": "milliy-bog'-residence-369",
+    "name": "Milliy bog' Residence",
+    "developer": "Milliy bog' Residence",
+    "developer_id": 237,
+    "developer_phone": "+998 55 588 88 80",
+    "phone": "+998 55 588 88 80",
+    "telegram": "https://t.me/milliybog2027",
     "district": "Мирзо-Улугбекский район",
-    "address": "г. Ташкент, Мирзо-Улугбекский район",
-    "completion": "2026",
-    "completion_date": "2026-12-19",
-    "year": 2026,
+    "address": "Toshkent Shahar, Mirzo-Ulug’bek tumani, Milliy bog’ ko’chasi 50/5",
+    "completion": "2027",
+    "completion_date": "2027-11-20",
+    "year": 2027,
     "status": "building",
     "recent": true,
-    "apartments": 1051,
-    "floors": 7,
+    "apartments": 0,
+    "floors": 8,
     "apartments_for_sale": null,
-    "price_m2": 16544000,
-    "price_min_m2": null,
-    "room_mix": {},
+    "price_m2": 12000000,
+    "price_min_m2": 12000000,
+    "room_mix": {
+     "1": 2,
+     "2": 2,
+     "3": 2
+    },
     "is_commercial": false,
     "verified": false,
     "nearby": [
      {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Парк новый Узбекистан",
-      "minutes": 9,
-      "on_foot": true
-     },
-     {
-      "category": "Выставочный центр",
-      "category_id": 16,
-      "name": "CAEX выставочный центр",
-      "minutes": 4,
-      "on_foot": true
-     },
-     {
-      "category": "Город",
-      "category_id": 15,
-      "name": "Олимпийский городок",
-      "minutes": 15,
-      "on_foot": true
-     },
-     {
-      "category": "Университет",
-      "category_id": 14,
-      "name": "AKFA Университет",
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "ТРЦ Chimgan",
       "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Рынок ТТЗ",
+      "minutes": 7,
       "on_foot": true
      },
      {
       "category": "Метро",
       "category_id": 1,
       "name": "Буюк Ипак Йули",
-      "minutes": 20,
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк новый Узбекистан",
+      "minutes": 10,
       "on_foot": true
      }
     ],
-    "declared_retail_min": null,
-    "declared_metro_min": 20,
+    "declared_retail_min": 5,
+    "declared_metro_min": 15,
     "area": "город",
     "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/maftun-makon-320",
+    "url": "https://yangiuylar.uz/novostroyka/milliy-bog'-residence-369",
     "coord_approx": false
    }
   },
@@ -2591,141 +2748,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.327248,
-     41.321892
-    ]
-   },
-   "properties": {
-    "yu_id": 158,
-    "slug": "flagman-158",
-    "name": "NRG Flagman",
-    "developer": "NRG-BI",
-    "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "+998 93 180 02 61",
-    "telegram": "https://t.me/BonuNRG_BI",
-    "district": "Мирзо-Улугбекский район",
-    "address": "г. Ташкент, улица Мухаммада Юсуфа, 54",
-    "completion": "2026",
-    "completion_date": "2026-05-29",
-    "year": 2026,
-    "status": "done",
-    "recent": true,
-    "apartments": 80,
-    "floors": 16,
-    "apartments_for_sale": null,
-    "price_m2": 13200000,
-    "price_min_m2": null,
-    "room_mix": {
-     "2": 1,
-     "3": 3,
-     "4+": 2
-    },
-    "is_commercial": false,
-    "verified": false,
-    "nearby": [
-     {
-      "category": "Фитнес",
-      "category_id": 13,
-      "name": "Befit",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Базар",
-      "category_id": 4,
-      "name": "Паркентский Рынок",
-      "minutes": 4,
-      "on_foot": true
-     },
-     {
-      "category": "Банк",
-      "category_id": 23,
-      "name": "Kapital Bank",
-      "minutes": 4,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Буюк Ипак Йули",
-      "minutes": 5,
-      "on_foot": true
-     },
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Эко Парк",
-      "minutes": 15,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Korzinka",
-      "minutes": 5,
-      "on_foot": true
-     }
-    ],
-    "declared_retail_min": 4,
-    "declared_metro_min": 5,
-    "area": "город",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/flagman-158",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     69.347664,
-     41.316424
-    ]
-   },
-   "properties": {
-    "yu_id": 317,
-    "slug": "nrg-voha-317",
-    "name": "NRG Voha",
-    "developer": "NRG-BI",
-    "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
-    "district": "Мирзо-Улугбекский район",
-    "address": "г Ташкент, Мирзо-Улугбекский район, Кайнарсай, 136А",
-    "completion": "2025",
-    "completion_date": "2025-10-25",
-    "year": 2025,
-    "status": "done",
-    "recent": true,
-    "apartments": 249,
-    "floors": 5,
-    "apartments_for_sale": null,
-    "price_m2": 31000000,
-    "price_min_m2": 25040258,
-    "room_mix": {
-     "2": 9,
-     "3": 11,
-     "4+": 8
-    },
-    "is_commercial": false,
-    "verified": true,
-    "nearby": [],
-    "declared_retail_min": null,
-    "declared_metro_min": null,
-    "area": "город",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/nrg-voha-317",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      69.318679,
      41.327276
     ]
@@ -2736,9 +2758,9 @@
     "name": "NRG-BI 4U Tashkent",
     "developer": "NRG-BI",
     "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
     "district": "Мирзо-Улугбекский район",
     "address": "г. Ташкент, Мирзо-Улугбекский район",
     "completion": "2027",
@@ -2749,8 +2771,8 @@
     "apartments": 429,
     "floors": 25,
     "apartments_for_sale": null,
-    "price_m2": 24000000,
-    "price_min_m2": 19093000,
+    "price_m2": 20927000,
+    "price_min_m2": null,
     "room_mix": {
      "1": 4,
      "2": 7,
@@ -2758,7 +2780,7 @@
      "4+": 3
     },
     "is_commercial": false,
-    "verified": false,
+    "verified": true,
     "nearby": [
      {
       "category": "Университет",
@@ -2819,9 +2841,9 @@
     "name": "NRG-BI Botanika Saroyi",
     "developer": "NRG-BI",
     "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
     "district": "Мирзо-Улугбекский район",
     "address": "г. Ташкент, Мирзо-Улугбекский район, улица Богишамол ( рядом с Ботаническим садом)",
     "completion": "2026",
@@ -2832,7 +2854,7 @@
     "apartments": 564,
     "floors": 16,
     "apartments_for_sale": null,
-    "price_m2": 19950000,
+    "price_m2": 17082000,
     "price_min_m2": null,
     "room_mix": {
      "1": 3,
@@ -2840,7 +2862,7 @@
      "3": 1
     },
     "is_commercial": false,
-    "verified": false,
+    "verified": true,
     "nearby": [
      {
       "category": "Маркет",
@@ -2883,6 +2905,219 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/botanika-saroyi-106",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.327248,
+     41.321892
+    ]
+   },
+   "properties": {
+    "yu_id": 158,
+    "slug": "flagman-158",
+    "name": "NRG-BI Flagman",
+    "developer": "NRG-BI",
+    "developer_id": 200,
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
+    "district": "Мирзо-Улугбекский район",
+    "address": "г. Ташкент, улица Мухаммада Юсуфа, 54",
+    "completion": "2026",
+    "completion_date": "2026-05-29",
+    "year": 2026,
+    "status": "done",
+    "recent": true,
+    "apartments": 80,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 27936000,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 1,
+     "3": 3,
+     "4+": 2
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Фитнес",
+      "category_id": 13,
+      "name": "Befit",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Паркентский Рынок",
+      "minutes": 4,
+      "on_foot": true
+     },
+     {
+      "category": "Банк",
+      "category_id": 23,
+      "name": "Kapital Bank",
+      "minutes": 4,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Буюк Ипак Йули",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Эко Парк",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 5,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 4,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/flagman-158",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.4078,
+     41.324466
+    ]
+   },
+   "properties": {
+    "yu_id": 320,
+    "slug": "maftun-makon-320",
+    "name": "NRG-BI Maftun Makon",
+    "developer": "NRG-BI",
+    "developer_id": 200,
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
+    "district": "Мирзо-Улугбекский район",
+    "address": "г. Ташкент, Мирзо-Улугбекский район",
+    "completion": "2026",
+    "completion_date": "2026-12-19",
+    "year": 2026,
+    "status": "building",
+    "recent": true,
+    "apartments": 1051,
+    "floors": 7,
+    "apartments_for_sale": null,
+    "price_m2": 15215000,
+    "price_min_m2": null,
+    "room_mix": {},
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк новый Узбекистан",
+      "minutes": 9,
+      "on_foot": true
+     },
+     {
+      "category": "Выставочный центр",
+      "category_id": 16,
+      "name": "CAEX выставочный центр",
+      "minutes": 4,
+      "on_foot": true
+     },
+     {
+      "category": "Город",
+      "category_id": 15,
+      "name": "Олимпийский городок",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "AKFA Университет",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Буюк Ипак Йули",
+      "minutes": 20,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": 20,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/maftun-makon-320",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.347664,
+     41.316424
+    ]
+   },
+   "properties": {
+    "yu_id": 317,
+    "slug": "nrg-voha-317",
+    "name": "NRG-BI Voha",
+    "developer": "NRG-BI",
+    "developer_id": 200,
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "nrgbi_official_bot",
+    "district": "Мирзо-Улугбекский район",
+    "address": "г Ташкент, Мирзо-Улугбекский район, Кайнарсай, 136А",
+    "completion": "2025",
+    "completion_date": "2025-10-25",
+    "year": 2025,
+    "status": "done",
+    "recent": true,
+    "apartments": 249,
+    "floors": 5,
+    "apartments_for_sale": null,
+    "price_m2": 31646685,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 9,
+     "3": 11,
+     "4+": 8
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/nrg-voha-317",
     "coord_approx": false
    }
   },
@@ -2999,7 +3234,7 @@
     "apartments": 542,
     "floors": 12,
     "apartments_for_sale": null,
-    "price_m2": 15800000,
+    "price_m2": 19000000,
     "price_min_m2": null,
     "room_mix": {
      "1": 2,
@@ -3141,6 +3376,77 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.388819,
+     41.371242
+    ]
+   },
+   "properties": {
+    "yu_id": 201,
+    "slug": "perspektiva-201",
+    "name": "Perspektiva",
+    "developer": "Armstroy",
+    "developer_id": 139,
+    "developer_phone": "+998 91 019 44 88",
+    "phone": "+998 91 019 44 88",
+    "telegram": "https://t.me/armstroyofis",
+    "district": "Мирзо-Улугбекский район",
+    "address": "улица Корамурт, 33А",
+    "completion": "2025",
+    "completion_date": "2025-10-31",
+    "year": 2025,
+    "status": "done",
+    "recent": true,
+    "apartments": 107,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 9000000,
+    "price_min_m2": null,
+    "room_mix": {},
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Буюк Ипак Йули",
+      "minutes": 20,
+      "on_foot": true
+     },
+     {
+      "category": "Банк",
+      "category_id": 23,
+      "name": "Asia Alliance Bank",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 20,
+      "on_foot": true
+     },
+     {
+      "category": "Выпечка",
+      "category_id": 22,
+      "name": "Safia",
+      "minutes": 9,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 20,
+    "declared_metro_min": 20,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/perspektiva-201",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.315337,
      41.321398
     ]
@@ -3256,10 +3562,7 @@
     "price_m2": null,
     "price_min_m2": null,
     "room_mix": {
-     "1": 2,
-     "2": 5,
-     "3": 6,
-     "4+": 2
+     "4+": 3
     },
     "is_commercial": false,
     "verified": true,
@@ -3811,7 +4114,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 164,
     "floors": 9,
@@ -3920,6 +4223,73 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/favorit-residence-328",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.2198,
+     41.2269
+    ]
+   },
+   "properties": {
+    "yu_id": 381,
+    "slug": "gulsaroy-381",
+    "name": "Gulsaroy",
+    "developer": "Gulsaroy",
+    "developer_id": 248,
+    "developer_phone": "+998 78 707 87 00",
+    "phone": "+998 78 707 87 00",
+    "telegram": "https://t.me/gulsaroy1",
+    "district": "Сергелийский район",
+    "address": "Sergeli tumani, Bunyodobod MFY, Yangi Sergeli ko'chasi, 39-uy",
+    "completion": "2028",
+    "completion_date": "2028-02-10",
+    "year": 2028,
+    "status": "done",
+    "recent": true,
+    "apartments": 175,
+    "floors": 8,
+    "apartments_for_sale": 170,
+    "price_m2": 12200000,
+    "price_min_m2": 12200000,
+    "room_mix": {
+     "2": 2,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Школа",
+      "category_id": 19,
+      "name": "322 школа",
+      "minutes": 13,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Узгариш",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 10,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/gulsaroy-381",
     "coord_approx": false
    }
   },
@@ -4533,7 +4903,7 @@
     "price_min_m2": null,
     "room_mix": {
      "1": 1,
-     "2": 9,
+     "2": 8,
      "3": 3
     },
     "is_commercial": false,
@@ -4595,6 +4965,65 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.160751,
+     41.309124
+    ]
+   },
+   "properties": {
+    "yu_id": 353,
+    "slug": "beshqayrag'och-353",
+    "name": "Beshqayrag'och",
+    "developer": "Benefit Build",
+    "developer_id": 224,
+    "developer_phone": "+998 94 602 22 66",
+    "phone": "+998 94 602 22 66",
+    "telegram": "https://t.me/benefitgroup1",
+    "district": "Учтепинский район",
+    "address": "Uchtepa tumani, Beshqayrag'och korzinka yonida",
+    "completion": "2026",
+    "completion_date": "2026-12-10",
+    "year": 2026,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 12,
+    "apartments_for_sale": null,
+    "price_m2": 12000000,
+    "price_min_m2": 12000000,
+    "room_mix": {
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Мечеть",
+      "category_id": 9,
+      "name": "Мечеть Beshqayrag'och",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/beshqayrag'och-353",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.171013,
      41.273081
     ]
@@ -4618,7 +5047,7 @@
     "apartments": 991,
     "floors": 9,
     "apartments_for_sale": null,
-    "price_m2": 11500000,
+    "price_m2": 12000000,
     "price_min_m2": null,
     "room_mix": {
      "1": 6,
@@ -4784,12 +5213,12 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 600,
     "floors": 9,
     "apartments_for_sale": null,
-    "price_m2": 8600000,
+    "price_m2": 9000000,
     "price_min_m2": null,
     "room_mix": {
      "1": 19,
@@ -4871,7 +5300,7 @@
     "apartments": 3304,
     "floors": 16,
     "apartments_for_sale": 13,
-    "price_m2": 11500000,
+    "price_m2": 13200000,
     "price_min_m2": 9000000,
     "room_mix": {
      "1": 2,
@@ -4879,7 +5308,7 @@
      "3": 3
     },
     "is_commercial": false,
-    "verified": true,
+    "verified": false,
     "nearby": [
      {
       "category": "Базар",
@@ -4948,7 +5377,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 1735,
     "floors": 16,
@@ -5284,7 +5713,7 @@
     "completion": "2026",
     "completion_date": "2026-11-30",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 1900,
     "floors": 16,
@@ -5548,7 +5977,7 @@
     "floors": 9,
     "apartments_for_sale": null,
     "price_m2": 17300000,
-    "price_min_m2": null,
+    "price_min_m2": 17300000,
     "room_mix": {
      "1": 3,
      "2": 6,
@@ -5646,7 +6075,7 @@
     "price_m2": 13000000,
     "price_min_m2": null,
     "room_mix": {
-     "1": 3,
+     "1": 2,
      "2": 1,
      "3": 1
     },
@@ -5803,7 +6232,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 63,
     "floors": 8,
@@ -6055,6 +6484,74 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.281911,
+     41.364251
+    ]
+   },
+   "properties": {
+    "yu_id": 355,
+    "slug": "afsona-residence-355",
+    "name": "Afsona Residence",
+    "developer": "General Construction",
+    "developer_id": 226,
+    "developer_phone": "+998 78 555 55 44",
+    "phone": "+998 78 555 55 44",
+    "telegram": "https://t.me/generalconstructionuz",
+    "district": "Юнусабадский район",
+    "address": "Yunusobod tumani, Adolat MFY, 4-mavze, 28A-uy",
+    "completion": "2027",
+    "completion_date": "2027-12-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 12,
+    "apartments_for_sale": null,
+    "price_m2": 16000000,
+    "price_min_m2": 16000000,
+    "room_mix": {
+     "1": 2,
+     "2": 3,
+     "3": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Юнусабад",
+      "minutes": 6,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Mega Planet",
+      "minutes": 3,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Юнусабадский рынок",
+      "minutes": 5,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 3,
+    "declared_metro_min": 6,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/afsona-residence-355",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.310495,
      41.353558
     ]
@@ -6293,6 +6790,75 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.302653,
+     41.353937
+    ]
+   },
+   "properties": {
+    "yu_id": 356,
+    "slug": "chinobod-avenue-356",
+    "name": "Chinobod Avenue",
+    "developer": "Shohsaroy Uylari",
+    "developer_id": 227,
+    "developer_phone": "+998 55 504 99 99",
+    "phone": "+998 55 504 99 99",
+    "telegram": "https://t.me/Chinobod_Avenue",
+    "district": "Юнусабадский район",
+    "address": "Yunusobod tumani, Chinobod ko'chasi, 88A",
+    "completion": "2027",
+    "completion_date": "2027-12-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 252,
+    "floors": 14,
+    "apartments_for_sale": null,
+    "price_m2": 14000000,
+    "price_min_m2": 14000000,
+    "room_mix": {
+     "1": 1,
+     "2": 1,
+     "3": 1,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "High Town Mall",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Юнусабадский рынок",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Шахристан",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 10,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/chinobod-avenue-356",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.300407,
      41.354133
     ]
@@ -6473,6 +7039,147 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.315085,
+     41.409504
+    ]
+   },
+   "properties": {
+    "yu_id": 342,
+    "slug": "green-tashkent-342",
+    "name": "Green Tashkent",
+    "developer": "Green Tashkent",
+    "developer_id": 215,
+    "developer_phone": "+998 55 588 22 29",
+    "phone": "+998 55 588 22 29",
+    "telegram": "https://t.me/green_tashkent",
+    "district": "Юнусабадский район",
+    "address": "Toshkent tumani, Ibrat MFY, Chimkent yo’li 49-uy",
+    "completion": "2028",
+    "completion_date": "2028-12-05",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 10,
+    "apartments_for_sale": null,
+    "price_m2": 11000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 3,
+     "2": 5
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Уч кахрамон",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Шахристан",
+      "minutes": 5,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 5,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/green-tashkent-342",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.323481,
+     41.373822
+    ]
+   },
+   "properties": {
+    "yu_id": 354,
+    "slug": "hamshahar-354",
+    "name": "Hamshahar",
+    "developer": "Hamall development",
+    "developer_id": 225,
+    "developer_phone": "+998 55 000 88 88",
+    "phone": "1244",
+    "telegram": "https://t.me/hamshahar_uz",
+    "district": "Юнусабадский район",
+    "address": "Tutzor MFY, TXAY yoqasi ko'chasi, 25 uy",
+    "completion": "2027",
+    "completion_date": "2027-12-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 980,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 9050000,
+    "price_min_m2": 9050000,
+    "room_mix": {
+     "2": 1,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Мечеть",
+      "category_id": 9,
+      "name": "Юнособод Джума",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Ботанический сад",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Юнусабад",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Mega Planet",
+      "minutes": 3,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 3,
+    "declared_metro_min": 7,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/hamshahar-354",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.310773,
      41.35638
     ]
@@ -6546,6 +7253,48 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/high-town-city-303",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.290654,
+     41.323373
+    ]
+   },
+   "properties": {
+    "yu_id": 276,
+    "slug": "imperial-club-city-276",
+    "name": "Imperial Club City",
+    "developer": "Newmon Group",
+    "developer_id": 181,
+    "developer_phone": "+998 95 890 77 77",
+    "phone": "+998 95 890 77 77",
+    "telegram": "https://t.me/imperialclubcity77",
+    "district": "Юнусабадский район",
+    "address": "г. Ташкент, Юнусабадский район, 5-й проезд Ниёзбек Йули, 29А",
+    "completion": "2025",
+    "completion_date": "2025-12-31",
+    "year": 2025,
+    "status": "done",
+    "recent": true,
+    "apartments": 437,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": null,
+    "price_min_m2": null,
+    "room_mix": {},
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/imperial-club-city-276",
     "coord_approx": false
    }
   },
@@ -6743,7 +7492,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 1260,
     "floors": 16,
@@ -6799,6 +7548,162 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/musaffo-112",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.268508,
+     41.375113
+    ]
+   },
+   "properties": {
+    "yu_id": 384,
+    "slug": "nasim-384",
+    "name": "Nasim",
+    "developer": "Nasim",
+    "developer_id": 252,
+    "developer_phone": "+998 55 000 70 77",
+    "phone": "+998 55 000 70 77",
+    "telegram": "https://t.me/nasimtjm",
+    "district": "Юнусабадский район",
+    "address": "Yuqori Qoraqamish ko’chasi 2",
+    "completion": "2028",
+    "completion_date": "2028-02-20",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 3000,
+    "floors": 0,
+    "apartments_for_sale": null,
+    "price_m2": 11500000,
+    "price_min_m2": 11500000,
+    "room_mix": {
+     "1": 5,
+     "2": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Выпечка",
+      "category_id": 22,
+      "name": "Safia",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "ТЦ Yunusabad Gallery",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Спорт",
+      "category_id": 24,
+      "name": "Футбольный клуб Легенда",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Школа",
+      "category_id": 19,
+      "name": "Nova School",
+      "minutes": 2,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Alfraganus universiteti",
+      "minutes": 2,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/nasim-384",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.244703,
+     41.401931
+    ]
+   },
+   "properties": {
+    "yu_id": 370,
+    "slug": "o'rmon-saroyi-370",
+    "name": "O'rmon Saroyi",
+    "developer": "Vatan",
+    "developer_id": 238,
+    "developer_phone": "+998 55 515 01 00",
+    "phone": "+998 55 515 01 00",
+    "telegram": "https://t.me/+JRz45fsgQBRkMDRi",
+    "district": "Юнусабадский район",
+    "address": "Toshkent tumani, Hasanboy massivi, Sanoat ko'chasi, 93-uy",
+    "completion": "2028",
+    "completion_date": "2028-12-20",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 12,
+    "apartments_for_sale": null,
+    "price_m2": 9500000,
+    "price_min_m2": 9500000,
+    "room_mix": {
+     "1": 7,
+     "2": 10,
+     "3": 5
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "High Town Mall",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Alfraganus universiteti",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Уч кахрамон",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/o'rmon-saroyi-370",
     "coord_approx": false
    }
   },
@@ -7075,6 +7980,142 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.278039,
+     41.376926
+    ]
+   },
+   "properties": {
+    "yu_id": 365,
+    "slug": "white-house-365",
+    "name": "White House",
+    "developer": "Business Tower",
+    "developer_id": 233,
+    "developer_phone": "+998 78 555 11 88",
+    "phone": "+998 78 555 11 88",
+    "telegram": "",
+    "district": "Юнусабадский район",
+    "address": "Yunusobod tumani, 9-mavze",
+    "completion": "2027",
+    "completion_date": "2027-05-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 135,
+    "floors": 0,
+    "apartments_for_sale": null,
+    "price_m2": 11000000,
+    "price_min_m2": 11000000,
+    "room_mix": {
+     "1": 4,
+     "2": 3,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Юнусабад",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Alfraganus universiteti",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Mega Planet",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/white-house-365",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.31042,
+     41.35666
+    ]
+   },
+   "properties": {
+    "yu_id": 372,
+    "slug": "wonderful-city-372",
+    "name": "Wonderful city",
+    "developer": "Wonderful city",
+    "developer_id": 240,
+    "developer_phone": "+998 71 205 02 03",
+    "phone": "+998 71 205 02 03",
+    "telegram": "https://t.me/wonderfulcityuz",
+    "district": "Юнусабадский район",
+    "address": "Тошкент шаҳри, Юнусобод тумани, Янги Шаҳар кўчаси, 67",
+    "completion": "2027",
+    "completion_date": "2027-05-31",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 12,
+    "apartments_for_sale": null,
+    "price_m2": 16700000,
+    "price_min_m2": 16700000,
+    "room_mix": {
+     "1": 2,
+     "2": 3,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Юнусабад",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Санатория",
+      "category_id": 7,
+      "name": "Санаторий Чинобод",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "High Town Mall",
+      "minutes": 5,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 5,
+    "declared_metro_min": 10,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/wonderful-city-372",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.275278,
      41.370748
     ]
@@ -7339,7 +8380,7 @@
     "completion": "2026",
     "completion_date": "2026-10-31",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 1200,
     "floors": 16,
@@ -7519,7 +8560,7 @@
     "developer_id": 60,
     "developer_phone": "+998 78 122 22 20",
     "phone": "+998 78 122 22 20",
-    "telegram": "https://t.me/+998781222220",
+    "telegram": "https://t.me/kvartira_istanbulcity",
     "district": "Яккасарайский район",
     "address": "г. Ташкент, Яккасарайский р-н, ул. Абдулла Қаххор, 49",
     "completion": "2028",
@@ -7530,7 +8571,7 @@
     "apartments": 2200,
     "floors": 20,
     "apartments_for_sale": 161,
-    "price_m2": 17400000,
+    "price_m2": 18500000,
     "price_min_m2": null,
     "room_mix": {
      "1": 4,
@@ -7843,88 +8884,267 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.262611,
-     41.275121
+     69.243636,
+     41.29739
     ]
    },
    "properties": {
-    "yu_id": 117,
-    "slug": "yakkasaroy-palace-117",
-    "name": "Yakkasaroy Palace",
-    "developer": "Elite Development",
-    "developer_id": 72,
-    "developer_phone": "+998 94 607 11 11",
-    "phone": "+998 94 607 11 11",
-    "telegram": "",
+    "yu_id": 349,
+    "slug": "referans-seoul-residence-349",
+    "name": "Referans Seoul Residence",
+    "developer": "Özgüven",
+    "developer_id": 221,
+    "developer_phone": "+998 78 113 13 03",
+    "phone": "+998 78 113 13 03",
+    "telegram": "https://t.me/ozguven_ozbekiston",
     "district": "Яккасарайский район",
-    "address": "г.Ташкент, Яккасарайский р-н ул.А.Каххара 49",
-    "completion": "2024",
-    "completion_date": "2024-12-30",
-    "year": 2024,
-    "status": "done",
+    "address": "город Ташкент, Яккасарайский район, Бурижар 1",
+    "completion": "2027",
+    "completion_date": "2027-11-15",
+    "year": 2027,
+    "status": "building",
     "recent": true,
-    "apartments": 219,
-    "floors": 12,
+    "apartments": 124,
+    "floors": 14,
     "apartments_for_sale": null,
-    "price_m2": 15500000,
-    "price_min_m2": 15500000,
+    "price_m2": 43600000,
+    "price_min_m2": 43600000,
     "room_mix": {
-     "1": 4,
-     "2": 5,
-     "3": 6,
-     "4+": 3
+     "3": 7
     },
     "is_commercial": false,
     "verified": false,
     "nearby": [
      {
-      "category": "Фитнес",
-      "category_id": 13,
-      "name": "Buka Fit",
-      "minutes": 8,
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Торговый центр Next",
+      "minutes": 7,
       "on_foot": true
      },
      {
       "category": "Парк",
       "category_id": 3,
-      "name": "Дустлик парк",
-      "minutes": 7,
+      "name": "Magic City",
+      "minutes": 8,
       "on_foot": true
      },
      {
-      "category": "Базар",
-      "category_id": 4,
-      "name": "Мирабадский рынок",
-      "minutes": 13,
-      "on_foot": true
-     },
-     {
-      "category": "Международный Аэропорт",
-      "category_id": 10,
-      "name": "Международный Аэропорт",
-      "minutes": 5,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Korzinka",
-      "minutes": 5,
+      "category": "Развлекательный Центр",
+      "category_id": 33,
+      "name": "Seoul Mun",
+      "minutes": 2,
       "on_foot": true
      },
      {
       "category": "Метро",
       "category_id": 1,
-      "name": "Ташкент",
+      "name": "Миллий бог",
+      "minutes": 5,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/referans-seoul-residence-349",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.23878,
+     41.27049
+    ]
+   },
+   "properties": {
+    "yu_id": 389,
+    "slug": "tashwell-389",
+    "name": "Tashwell",
+    "developer": "Tashwell",
+    "developer_id": 257,
+    "developer_phone": "+998 78 777 24 24",
+    "phone": "+998 78 777 24 24",
+    "telegram": "",
+    "district": "Яккасарайский район",
+    "address": "Яккасарайский район, ул. Шота Руставели, 6",
+    "completion": "2027",
+    "completion_date": "2027-03-11",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 819,
+    "floors": 25,
+    "apartments_for_sale": null,
+    "price_m2": null,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 7,
+     "3": 6,
+     "4+": 5
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Vega Center",
+      "minutes": 6,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк Гафура Гуляма",
+      "minutes": 8,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Мирзо Улугбек",
+      "minutes": 8,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 6,
+    "declared_metro_min": 8,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/tashwell-389",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.195684,
+     41.215987
+    ]
+   },
+   "properties": {
+    "yu_id": 352,
+    "slug": "bir-makon-352",
+    "name": "Bir Makon",
+    "developer": "Hilmar Development",
+    "developer_id": 223,
+    "developer_phone": "+998 70 501 22 22",
+    "phone": "+998 70 501 22 22",
+    "telegram": "https://t.me/hilmar_development",
+    "district": "Янгихаётский район",
+    "address": "Ташкент, Янгихаётский район",
+    "completion": "2027",
+    "completion_date": "2027-08-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 11000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 4,
+     "2": 5,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Сергели",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": 7,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/bir-makon-352",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.240543,
+     41.204837
+    ]
+   },
+   "properties": {
+    "yu_id": 344,
+    "slug": "ezgu-makon-344",
+    "name": "Ezgu Makon",
+    "developer": "Surxon Sanoat Qurilish",
+    "developer_id": 217,
+    "developer_phone": "+998 55 055 66 66",
+    "phone": "+998 55 055 66 66",
+    "telegram": "https://t.me/ezgumakon",
+    "district": "Янгихаётский район",
+    "address": "Toshkent sh, Yangihayot tumani, Index",
+    "completion": "2027",
+    "completion_date": "2027-03-10",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 12000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 2,
+     "2": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Зоопарк",
+      "category_id": 8,
+      "name": "Magic Safari",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Golden Life",
+      "minutes": 8,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Турон",
       "minutes": 10,
       "on_foot": true
      }
     ],
-    "declared_retail_min": 5,
+    "declared_retail_min": 8,
     "declared_metro_min": 10,
     "area": "город",
     "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/yakkasaroy-palace-117",
+    "url": "https://yangiuylar.uz/novostroyka/ezgu-makon-344",
     "coord_approx": false
    }
   },
@@ -7956,7 +9176,7 @@
     "apartments": 162,
     "floors": 9,
     "apartments_for_sale": null,
-    "price_m2": 7800000,
+    "price_m2": 10200000,
     "price_min_m2": null,
     "room_mix": {
      "1": 4,
@@ -8090,8 +9310,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.317843,
-     41.329896
+     69.22936,
+     41.205165
     ]
    },
    "properties": {
@@ -8102,7 +9322,7 @@
     "developer_id": 120,
     "developer_phone": "+998 78 113 80 85",
     "phone": "+998 78 113 80 85",
-    "telegram": "https://t.me/Park_avenue_sale",
+    "telegram": "https://t.me/arkandevelopment_uz",
     "district": "Янгихаётский район",
     "address": "г. Ташкент, район Янгихайот, улица Спутник 7, 5",
     "completion": "2026",
@@ -8164,6 +9384,73 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/park-avenue-175",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.187381,
+     41.218217
+    ]
+   },
+   "properties": {
+    "yu_id": 347,
+    "slug": "premium-darxan-347",
+    "name": "Premium Darxan",
+    "developer": "Minara",
+    "developer_id": 220,
+    "developer_phone": "+998 95 316 11 11",
+    "phone": "+998 95 316 11 11",
+    "telegram": "https://t.me/premiumdarxan",
+    "district": "Янгихаётский район",
+    "address": "Toshkent sh, Yangihayot tumani, Yangi Darxon MFY",
+    "completion": "2027",
+    "completion_date": "2027-08-10",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 13,
+    "apartments_for_sale": null,
+    "price_m2": 14000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 1,
+     "2": 9
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Makro",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Сергели",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Школа",
+      "category_id": 19,
+      "name": "303 Школа",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 5,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/premium-darxan-347",
     "coord_approx": false
    }
   },
@@ -8401,7 +9688,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 2510,
     "floors": 12,
@@ -8483,7 +9770,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 300,
     "floors": 10,
@@ -9009,95 +10296,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.30653,
-     41.283044
-    ]
-   },
-   "properties": {
-    "yu_id": 160,
-    "slug": "san'at-160",
-    "name": "BI San'at",
-    "developer": "NRG-BI",
-    "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "+998 93 180 02 61",
-    "telegram": "https://t.me/BonuNRG_BI",
-    "district": "Яшнабадский район",
-    "address": "г. Ташкент, Яшнабадский район, улица Фергана йули, 27/3",
-    "completion": "2026",
-    "completion_date": "2026-07-25",
-    "year": 2026,
-    "status": "done",
-    "recent": true,
-    "apartments": 440,
-    "floors": 16,
-    "apartments_for_sale": null,
-    "price_m2": 15000000,
-    "price_min_m2": null,
-    "room_mix": {
-     "1": 3,
-     "2": 2,
-     "3": 4
-    },
-    "is_commercial": false,
-    "verified": false,
-    "nearby": [
-     {
-      "category": "Ресторан",
-      "category_id": 20,
-      "name": "Bon!",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Университет",
-      "category_id": 14,
-      "name": "Westminister",
-      "minutes": 12,
-      "on_foot": true
-     },
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Парк Фуркат",
-      "minutes": 7,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Havas",
-      "minutes": 7,
-      "on_foot": true
-     },
-     {
-      "category": "Выпечка",
-      "category_id": 22,
-      "name": "Safia",
-      "minutes": 2,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Ташкент",
-      "minutes": 6,
-      "on_foot": true
-     }
-    ],
-    "declared_retail_min": 7,
-    "declared_metro_min": 6,
-    "area": "город",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/san'at-160",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      69.362302,
      41.275083
     ]
@@ -9376,7 +10574,7 @@
     "completion": "2026",
     "completion_date": "2026-11-30",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 143,
     "floors": 13,
@@ -9384,7 +10582,7 @@
     "price_m2": 13200000,
     "price_min_m2": null,
     "room_mix": {
-     "1": 2,
+     "1": 3,
      "2": 5,
      "3": 1
     },
@@ -9451,7 +10649,7 @@
     "completion": "2026",
     "completion_date": "2026-11-30",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 600,
     "floors": 13,
@@ -9729,6 +10927,75 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.332597,
+     41.273257
+    ]
+   },
+   "properties": {
+    "yu_id": 360,
+    "slug": "hayaat-360",
+    "name": "Hayaat",
+    "developer": "Bashkent",
+    "developer_id": 228,
+    "developer_phone": "+998 78 148 55 55",
+    "phone": "+998 78 148 55 55",
+    "telegram": "https://t.me/bashkent_tjm",
+    "district": "Яшнабадский район",
+    "address": "город Ташкент, Яшнабадский район, ул. Джаркурганская, 47А",
+    "completion": "2027",
+    "completion_date": "2027-12-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 1312,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 13000000,
+    "price_min_m2": 13000000,
+    "room_mix": {
+     "1": 3,
+     "2": 3,
+     "3": 2,
+     "4+": 4
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Куйлюк базар",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Эко Парк",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Дустлик",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 15,
+    "declared_metro_min": 7,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/hayaat-360",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.308339,
      41.304486
     ]
@@ -9806,6 +11073,149 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/livingood-290",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.332597,
+     41.273257
+    ]
+   },
+   "properties": {
+    "yu_id": 358,
+    "slug": "mening-orzuyim-358",
+    "name": "Mening orzuyim",
+    "developer": "Bashkent",
+    "developer_id": 228,
+    "developer_phone": "+998 78 148 55 55",
+    "phone": "+998 78 148 55 55",
+    "telegram": "https://t.me/bashkent_tjm",
+    "district": "Яшнабадский район",
+    "address": "город Ташкент, Яшнабадский район, Ул. Джаркурганская, 47",
+    "completion": "2028",
+    "completion_date": "2028-03-15",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 12000000,
+    "price_min_m2": 12000000,
+    "room_mix": {
+     "1": 6,
+     "2": 5,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Эко Парк",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Куйлюк базар",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Дустлик",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 15,
+    "declared_metro_min": 7,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/mening-orzuyim-358",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.338152,
+     41.299237
+    ]
+   },
+   "properties": {
+    "yu_id": 363,
+    "slug": "mubaarak-363",
+    "name": "Mubaarak",
+    "developer": "NBT Development",
+    "developer_id": 231,
+    "developer_phone": "+998 55 050 10 10",
+    "phone": "+998 55 050 10 10",
+    "telegram": "https://t.me/mubaarakloyiha",
+    "district": "Яшнабадский район",
+    "address": "Ташкент, ул. Карасу, 43/3",
+    "completion": "2027",
+    "completion_date": "2027-02-10",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 360,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 13000000,
+    "price_min_m2": 13000000,
+    "room_mix": {
+     "1": 1,
+     "2": 4,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Дустлик",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Ашхабад парк",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Барака",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 5,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 5,
+    "declared_metro_min": 5,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/mubaarak-363",
     "coord_approx": false
    }
   },
@@ -9895,6 +11305,191 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.344739,
+     41.303619
+    ]
+   },
+   "properties": {
+    "yu_id": 159,
+    "slug": "sad'o-159",
+    "name": "NRG-BI Sad'o",
+    "developer": "NRG-BI",
+    "developer_id": 200,
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
+    "district": "Яшнабадский район",
+    "address": "г. Ташкент, р. Яшнабадский, ул. Паркентская",
+    "completion": "2027",
+    "completion_date": "2027-07-30",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 191,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 15437000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 1,
+     "2": 5,
+     "3": 5
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Гольф Клуб",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Город",
+      "category_id": 15,
+      "name": "Олимпийский городок",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Банк",
+      "category_id": 23,
+      "name": "Kapital Bank",
+      "minutes": 3,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Паркентский Рынок",
+      "minutes": 1,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Яшнабад",
+      "minutes": 6,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 4,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк новый Узбекистан",
+      "minutes": 20,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 1,
+    "declared_metro_min": 6,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/sad'o-159",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.30653,
+     41.283044
+    ]
+   },
+   "properties": {
+    "yu_id": 160,
+    "slug": "san'at-160",
+    "name": "NRG-BI San'at",
+    "developer": "NRG-BI",
+    "developer_id": 200,
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
+    "district": "Яшнабадский район",
+    "address": "г. Ташкент, Яшнабадский район, улица Фергана йули, 27/3",
+    "completion": "2026",
+    "completion_date": "2026-07-25",
+    "year": 2026,
+    "status": "done",
+    "recent": true,
+    "apartments": 440,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 15715000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 3,
+     "2": 2,
+     "3": 4
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Ресторан",
+      "category_id": 20,
+      "name": "Bon!",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Westminister",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк Фуркат",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Havas",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Выпечка",
+      "category_id": 22,
+      "name": "Safia",
+      "minutes": 2,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Ташкент",
+      "minutes": 6,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 6,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/san'at-160",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.36798,
      41.267467
     ]
@@ -9902,12 +11497,12 @@
    "properties": {
     "yu_id": 321,
     "slug": "nrg-yangi-baxt-321",
-    "name": "NRG Yangi Baxt",
+    "name": "NRG-BI Yangi Baxt",
     "developer": "NRG-BI",
     "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
     "district": "Яшнабадский район",
     "address": "г. Ташкент, Яшнабадский район, Олмос МСГ, проспект Ахангаран, 120",
     "completion": "2027",
@@ -9918,15 +11513,15 @@
     "apartments": 243,
     "floors": 16,
     "apartments_for_sale": null,
-    "price_m2": 11031680,
-    "price_min_m2": 11031680,
+    "price_m2": 11217000,
+    "price_min_m2": null,
     "room_mix": {
      "1": 3,
      "2": 6,
      "3": 4
     },
     "is_commercial": false,
-    "verified": false,
+    "verified": true,
     "nearby": [
      {
       "category": "Парк",
@@ -9977,24 +11572,24 @@
    "properties": {
     "yu_id": 322,
     "slug": "nrg-zamon-322",
-    "name": "NRG Zamon",
+    "name": "NRG-BI Zamon",
     "developer": "NRG-BI",
     "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "+998 93 180 02 61",
-    "telegram": "https://t.me/BonuNRG_BI",
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
     "district": "Яшнабадский район",
     "address": "г. Ташкент, Яшнабадский район",
     "completion": "2026",
     "completion_date": "2026-11-13",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 450,
     "floors": 12,
     "apartments_for_sale": null,
-    "price_m2": 12000000,
-    "price_min_m2": 11000000,
+    "price_m2": 11479000,
+    "price_min_m2": null,
     "room_mix": {
      "1": 4,
      "2": 6,
@@ -10002,7 +11597,7 @@
      "4+": 4
     },
     "is_commercial": false,
-    "verified": false,
+    "verified": true,
     "nearby": [
      {
       "category": "Парк",
@@ -10153,7 +11748,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 416,
     "floors": 15,
@@ -10295,6 +11890,88 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.291064,
+     41.274572
+    ]
+   },
+   "properties": {
+    "yu_id": 227,
+    "slug": "onix-227",
+    "name": "Onix",
+    "developer": "Onix",
+    "developer_id": 249,
+    "developer_phone": "+998 55 588 11 11",
+    "phone": "+998 55 588 11 11",
+    "telegram": "https://t.me/onix_callcenter",
+    "district": "Яшнабадский район",
+    "address": "Yashnobod tumani, Tuzel yaqinida",
+    "completion": "2028",
+    "completion_date": "2028-01-21",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 10900000,
+    "price_min_m2": 10900000,
+    "room_mix": {
+     "1": 2,
+     "2": 3,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Международный Аэропорт",
+      "category_id": 10,
+      "name": "Международный Аэропорт",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Вокзал",
+      "category_id": 35,
+      "name": "Северный вокзал",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Колледж",
+      "category_id": 21,
+      "name": "Железнодорожный колледж",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Клиника",
+      "category_id": 11,
+      "name": "Omega",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Школа",
+      "category_id": 19,
+      "name": "175 школа",
+      "minutes": 15,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/onix-227",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.327383,
      41.310433
     ]
@@ -10313,7 +11990,7 @@
     "completion": "2026",
     "completion_date": "2026-11-30",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 360,
     "floors": 9,
@@ -10322,7 +11999,7 @@
     "price_min_m2": null,
     "room_mix": {
      "1": 2,
-     "2": 6,
+     "2": 5,
      "3": 5
     },
     "is_commercial": false,
@@ -10585,7 +12262,7 @@
     "apartments": 208,
     "floors": 14,
     "apartments_for_sale": null,
-    "price_m2": 13000000,
+    "price_m2": 14300000,
     "price_min_m2": null,
     "room_mix": {
      "1": 3,
@@ -10643,102 +12320,6 @@
     "area": "город",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/sabot-residence-267",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     69.344739,
-     41.303619
-    ]
-   },
-   "properties": {
-    "yu_id": 159,
-    "slug": "sad'o-159",
-    "name": "Sad'o",
-    "developer": "NRG-BI",
-    "developer_id": 200,
-    "developer_phone": "+998 93 180 02 61",
-    "phone": "1360",
-    "telegram": "https://t.me/BonuNRG_BI",
-    "district": "Яшнабадский район",
-    "address": "г. Ташкент, р. Яшнабадский, ул. Паркентская",
-    "completion": "2027",
-    "completion_date": "2027-07-30",
-    "year": 2027,
-    "status": "building",
-    "recent": true,
-    "apartments": 191,
-    "floors": 9,
-    "apartments_for_sale": null,
-    "price_m2": 14500000,
-    "price_min_m2": null,
-    "room_mix": {
-     "1": 1,
-     "2": 5,
-     "3": 5
-    },
-    "is_commercial": false,
-    "verified": false,
-    "nearby": [
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Гольф Клуб",
-      "minutes": 10,
-      "on_foot": true
-     },
-     {
-      "category": "Город",
-      "category_id": 15,
-      "name": "Олимпийский городок",
-      "minutes": 15,
-      "on_foot": true
-     },
-     {
-      "category": "Банк",
-      "category_id": 23,
-      "name": "Kapital Bank",
-      "minutes": 3,
-      "on_foot": true
-     },
-     {
-      "category": "Базар",
-      "category_id": 4,
-      "name": "Паркентский Рынок",
-      "minutes": 1,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Яшнабад",
-      "minutes": 6,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Korzinka",
-      "minutes": 4,
-      "on_foot": true
-     },
-     {
-      "category": "Парк",
-      "category_id": 3,
-      "name": "Парк новый Узбекистан",
-      "minutes": 20,
-      "on_foot": true
-     }
-    ],
-    "declared_retail_min": 1,
-    "declared_metro_min": 6,
-    "area": "город",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/sad'o-159",
     "coord_approx": false
    }
   },
@@ -10829,6 +12410,89 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.316826,
+     41.316467
+    ]
+   },
+   "properties": {
+    "yu_id": 357,
+    "slug": "shohsaroy-towers-357",
+    "name": "Shohsaroy Towers",
+    "developer": "Shohsaroy Uylari",
+    "developer_id": 227,
+    "developer_phone": "+998 55 504 99 99",
+    "phone": "+998 55 504 99 99",
+    "telegram": "https://t.me/shohsaroyuylari_uz",
+    "district": "Яшнабадский район",
+    "address": "Toshkent, Yashnobod tumani, Boyqo'rg'on 82",
+    "completion": "2029",
+    "completion_date": "2029-05-10",
+    "year": 2029,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 27,
+    "apartments_for_sale": null,
+    "price_m2": 21000000,
+    "price_min_m2": 21000000,
+    "room_mix": {
+     "1": 2,
+     "2": 5,
+     "3": 1,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Пушкинская",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Буюк Ипак Йули",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Ресторан",
+      "category_id": 20,
+      "name": "Giotto",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Fast Food",
+      "category_id": 25,
+      "name": "Max Way",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Паркентский Рынок",
+      "minutes": 2,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 2,
+    "declared_metro_min": 7,
+    "area": "город",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/shohsaroy-towers-357",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.323341,
      41.304933
     ]
@@ -10847,7 +12511,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 462,
     "floors": 7,
@@ -10856,7 +12520,7 @@
     "price_min_m2": null,
     "room_mix": {
      "1": 1,
-     "2": 5
+     "2": 7
     },
     "is_commercial": false,
     "verified": true,
@@ -11018,7 +12682,7 @@
     "price_m2": null,
     "price_min_m2": null,
     "room_mix": {
-     "1": 12,
+     "1": 11,
      "2": 4
     },
     "is_commercial": false,
@@ -11297,6 +12961,112 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.267553,
+     40.234176
+    ]
+   },
+   "properties": {
+    "yu_id": 367,
+    "slug": "modern-house-367",
+    "name": "Modern House",
+    "developer": "Modern House",
+    "developer_id": 235,
+    "developer_phone": "+998 90 915 17 70",
+    "phone": "+998 90 915 17 70",
+    "telegram": "",
+    "district": "Бекабадский район",
+    "address": "Toshkent viloyati, Bekobod shahri, Yoshlik MFY",
+    "completion": "2026",
+    "completion_date": "2026-12-20",
+    "year": 2026,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 5,
+    "apartments_for_sale": null,
+    "price_m2": 6500000,
+    "price_min_m2": 6500000,
+    "room_mix": {
+     "2": 3,
+     "3": 5,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк Yoshlar",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/modern-house-367",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.267052,
+     40.234796
+    ]
+   },
+   "properties": {
+    "yu_id": 366,
+    "slug": "novapark-residence-366",
+    "name": "Novapark Residence",
+    "developer": "Novapark Residence",
+    "developer_id": 234,
+    "developer_phone": "+998 99 234 56 78",
+    "phone": "+998 99 234 56 78",
+    "telegram": "https://t.me/amirtemuravenue",
+    "district": "Бекабадский район",
+    "address": "Toshkent viloyati, Bekobod shahri, 14-daha",
+    "completion": "2027",
+    "completion_date": "2027-12-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 270,
+    "floors": 6,
+    "apartments_for_sale": null,
+    "price_m2": 6000000,
+    "price_min_m2": 6000000,
+    "room_mix": {
+     "2": 2,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/novapark-residence-366",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.935667,
      41.638133
     ]
@@ -11315,7 +13085,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 850,
     "floors": 7,
@@ -11397,7 +13167,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 323,
     "floors": 12,
@@ -11457,6 +13227,52 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.767315,
+     41.639007
+    ]
+   },
+   "properties": {
+    "yu_id": 368,
+    "slug": "oqtosh-avenue-368",
+    "name": "Oqtosh Avenue",
+    "developer": "Oqtosh Avenue",
+    "developer_id": 236,
+    "developer_phone": "+998 55 520 00 22",
+    "phone": "+998 55 520 00 22",
+    "telegram": "https://t.me/oqtosh_avenue",
+    "district": "Бостанлыкский район",
+    "address": "Ташкентская область, Бустанлыкский район, село Акташ",
+    "completion": "2027",
+    "completion_date": "2027-05-21",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 7,
+    "apartments_for_sale": null,
+    "price_m2": 22500000,
+    "price_min_m2": 22500000,
+    "room_mix": {
+     "2": 2,
+     "3": 1,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/oqtosh-avenue-368",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.77834,
      41.56435
     ]
@@ -11475,7 +13291,7 @@
     "completion": "2026",
     "completion_date": "2026-11-30",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 767,
     "floors": 9,
@@ -11933,77 +13749,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     69.162473,
-     41.235079
-    ]
-   },
-   "properties": {
-    "yu_id": 46,
-    "slug": "davr-residence-46",
-    "name": "Davr Residence",
-    "developer": "Binar Group",
-    "developer_id": 19,
-    "developer_phone": "+998 99 644 44 42",
-    "phone": "+998 95 801 33 33",
-    "telegram": "https://t.me/davrresidence2",
-    "district": "Зангиатинский район",
-    "address": "Ташкентская область, Зангиатинский район, улица \"Катта узбек тракти\", дом 5",
-    "completion": "2026",
-    "completion_date": "2026-12-01",
-    "year": 2026,
-    "status": "building",
-    "recent": true,
-    "apartments": 252,
-    "floors": 14,
-    "apartments_for_sale": null,
-    "price_m2": 6000000,
-    "price_min_m2": null,
-    "room_mix": {},
-    "is_commercial": false,
-    "verified": true,
-    "nearby": [
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Чоштепа",
-      "minutes": 13,
-      "on_foot": true
-     },
-     {
-      "category": "Маркет",
-      "category_id": 6,
-      "name": "Korzinka",
-      "minutes": 4,
-      "on_foot": true
-     },
-     {
-      "category": "Базар",
-      "category_id": 4,
-      "name": "Абу Сахий",
-      "minutes": 7,
-      "on_foot": true
-     },
-     {
-      "category": "Метро",
-      "category_id": 1,
-      "name": "Алмазар",
-      "minutes": 10,
-      "on_foot": true
-     }
-    ],
-    "declared_retail_min": 4,
-    "declared_metro_min": 10,
-    "area": "область",
-    "source": "yangiuylar.uz",
-    "url": "https://yangiuylar.uz/novostroyka/davr-residence-46",
-    "coord_approx": false
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      69.164832,
      41.245886
     ]
@@ -12146,6 +13891,87 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.155708,
+     41.31976
+    ]
+   },
+   "properties": {
+    "yu_id": 382,
+    "slug": "makon-residence-382",
+    "name": "Makon Residence",
+    "developer": "Makon Residence",
+    "developer_id": 250,
+    "developer_phone": "+998 78 113 70 07",
+    "phone": "+998 78 113 70 07",
+    "telegram": "https://t.me/megaaksiya20261",
+    "district": "Зангиатинский район",
+    "address": "Toshkent tumani, Yangi Toshmi chorraxasi",
+    "completion": "2028",
+    "completion_date": "2028-02-21",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 1300,
+    "floors": 14,
+    "apartments_for_sale": null,
+    "price_m2": 9000000,
+    "price_min_m2": 9000000,
+    "room_mix": {
+     "1": 1,
+     "2": 4
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Арзон Бозор",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Havas",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Ибн Сино",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Беруний",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 10,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/makon-residence-382",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.205849,
      41.198725
     ]
@@ -12169,7 +13995,7 @@
     "apartments": 1250,
     "floors": 16,
     "apartments_for_sale": 301,
-    "price_m2": 9000000,
+    "price_m2": 9800000,
     "price_min_m2": 9000000,
     "room_mix": {
      "1": 4,
@@ -12324,6 +14150,141 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.152697,
+     41.195055
+    ]
+   },
+   "properties": {
+    "yu_id": 340,
+    "slug": "vertical-340",
+    "name": "Vertical",
+    "developer": "Vertical Building",
+    "developer_id": 213,
+    "developer_phone": "+998 78 707 07 87",
+    "phone": "+998 78 707 07 87",
+    "telegram": "https://t.me/verticalbuilding",
+    "district": "Зангиатинский район",
+    "address": "Toshkent viloyati, Zangiota tumani, O'rta Ovul hududi",
+    "completion": "",
+    "completion_date": "",
+    "year": null,
+    "status": "building",
+    "recent": true,
+    "apartments": 270,
+    "floors": 5,
+    "apartments_for_sale": null,
+    "price_m2": 7500000,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 2,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Дехканский рынок",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 12,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/vertical-340",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.167663,
+     41.245431
+    ]
+   },
+   "properties": {
+    "yu_id": 351,
+    "slug": "vooha-351",
+    "name": "Vooha",
+    "developer": "Xon Saroy",
+    "developer_id": 24,
+    "developer_phone": "+998 71 200 74 00",
+    "phone": "+998 71 200 74 00",
+    "telegram": "https://t.me/XonSaroy",
+    "district": "Зангиатинский район",
+    "address": "",
+    "completion": "2029",
+    "completion_date": "2029-08-05",
+    "year": 2029,
+    "status": "building",
+    "recent": true,
+    "apartments": 2115,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 10490000,
+    "price_min_m2": 10490000,
+    "room_mix": {
+     "1": 5,
+     "2": 5,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Алмазар",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Chinni Bozor",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Бек Барака",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Абу Сахий",
+      "minutes": 3,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 3,
+    "declared_metro_min": 7,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/vooha-351",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.181301,
      41.185403
     ]
@@ -12398,6 +14359,74 @@
     "area": "область",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/yangi-avlod-259",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.155,
+     41.2505
+    ]
+   },
+   "properties": {
+    "yu_id": 333,
+    "slug": "yangi-eshonguzar-333",
+    "name": "Yangi Eshonguzar",
+    "developer": "Genus Development",
+    "developer_id": 45,
+    "developer_phone": "+998 78 150 33 11",
+    "phone": "+998 78 150 33 11",
+    "telegram": "https://t.me/genusuz",
+    "district": "Зангиатинский район",
+    "address": "Toshkent viloyati, Zangiota tumani, Eshongʻuzor shaharchasi",
+    "completion": "2028",
+    "completion_date": "2028-05-20",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 7200000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 2,
+     "2": 2,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Чоштепа",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Бек Барака",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Абу Сахий",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 15,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/yangi-eshonguzar-333",
     "coord_approx": false
    }
   },
@@ -12499,7 +14528,7 @@
     "completion": "2026",
     "completion_date": "2026-11-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 129,
     "floors": 5,
@@ -12563,7 +14592,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 1200,
     "floors": 7,
@@ -12619,6 +14648,202 @@
     "area": "область",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/do'rmon-saroyi-152",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.444703,
+     41.382346
+    ]
+   },
+   "properties": {
+    "yu_id": 387,
+    "slug": "do'rmon-tower-387",
+    "name": "Do'rmon tower",
+    "developer": "Do'rmon tower",
+    "developer_id": 255,
+    "developer_phone": "+998 88 028 88 28",
+    "phone": "+998 88 028 88 28",
+    "telegram": "https://t.me/dormon_tower",
+    "district": "Кибрайский район",
+    "address": "Улица Мевазор, 133",
+    "completion": "2027",
+    "completion_date": "2027-12-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 60,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 9100000,
+    "price_min_m2": 9100000,
+    "room_mix": {
+     "2": 1,
+     "3": 1,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Рынок ТТЗ",
+      "minutes": 15,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 15,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/do'rmon-tower-387",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.3512,
+     41.3986
+    ]
+   },
+   "properties": {
+    "yu_id": 364,
+    "slug": "kislorod-park-364",
+    "name": "Kislorod Park",
+    "developer": "Soha group",
+    "developer_id": 232,
+    "developer_phone": "+998 90 689 22 22",
+    "phone": "+998 90 689 22 22",
+    "telegram": "https://t.me/kislorodpark",
+    "district": "Кибрайский район",
+    "address": "Ташкентская область, Кибрайский район, МСГ Парвоз, улица Турон, 82",
+    "completion": "2027",
+    "completion_date": "2027-12-15",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 14,
+    "apartments_for_sale": null,
+    "price_m2": 10700000,
+    "price_min_m2": 10700000,
+    "room_mix": {
+     "1": 4,
+     "2": 5
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Зоопарк",
+      "category_id": 8,
+      "name": "Ташкентский зоопарк",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк Локомотив",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Рынок ТТЗ",
+      "minutes": 15,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/kislorod-park-364",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.379432,
+     41.367021
+    ]
+   },
+   "properties": {
+    "yu_id": 379,
+    "slug": "nurli-manzil-379",
+    "name": "Nurli manzil",
+    "developer": "Imozay",
+    "developer_id": 247,
+    "developer_phone": "+998 92 001 33 22",
+    "phone": "+998 92 001 33 22",
+    "telegram": "https://t.me/Imozay_toshkent",
+    "district": "Кибрайский район",
+    "address": "Qibray tumani, Salar shaharchasi, Bobonok 3-tor ko’chasi",
+    "completion": "2028",
+    "completion_date": "2028-01-20",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 8000000,
+    "price_min_m2": 8000000,
+    "room_mix": {
+     "1": 4,
+     "2": 7,
+     "3": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "ТРЦ Chimgan",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Рынок ТТЗ",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк Локомотив",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/nurli-manzil-379",
     "coord_approx": false
    }
   },
@@ -12942,6 +15167,81 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.359229,
+     40.906413
+    ]
+   },
+   "properties": {
+    "yu_id": 309,
+    "slug": "piskent-city-309",
+    "name": "Piskent City",
+    "developer": "PISKENT CONSTRUCT",
+    "developer_id": 195,
+    "developer_phone": "+998 95 707 11 88",
+    "phone": "+998 55 511 80 00",
+    "telegram": "https://t.me/Islom79",
+    "district": "Пскентский район",
+    "address": "Ташкентская область, Пскентский район, улица Амир Темур, дом 34",
+    "completion": "2026",
+    "completion_date": "2026-08-01",
+    "year": 2026,
+    "status": "done",
+    "recent": true,
+    "apartments": 520,
+    "floors": 7,
+    "apartments_for_sale": null,
+    "price_m2": 8500000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 4,
+     "2": 5,
+     "3": 2
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "\"IT Park\" Университет",
+      "minutes": 20,
+      "on_foot": true
+     },
+     {
+      "category": "Школа",
+      "category_id": 19,
+      "name": "Президентская школа (Нурафшон)",
+      "minutes": 20,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Uzum Маркет",
+      "minutes": 4,
+      "on_foot": true
+     },
+     {
+      "category": "Спорт",
+      "category_id": 24,
+      "name": "Футбольное поле",
+      "minutes": 4,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 4,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/piskent-city-309",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.270554,
      41.3946
     ]
@@ -13016,6 +15316,149 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.470314,
+     41.291023
+    ]
+   },
+   "properties": {
+    "yu_id": 362,
+    "slug": "crystal-avenue-362",
+    "name": "Crystal Avenue",
+    "developer": "Al Bina",
+    "developer_id": 230,
+    "developer_phone": "+998 71 205 10 68",
+    "phone": "+998 71 205 10 68",
+    "telegram": "",
+    "district": "Ташкентский район",
+    "address": "Yangi Toshkent",
+    "completion": "2027",
+    "completion_date": "2027-12-10",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 12,
+    "apartments_for_sale": null,
+    "price_m2": 22400000,
+    "price_min_m2": 21954275,
+    "room_mix": {
+     "1": 1,
+     "2": 1,
+     "3": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Рохат",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Развлекательный Центр",
+      "category_id": 33,
+      "name": "Самый высокий фонтан в Центральный Азии",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Университет “Новый Узбекистан”",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Библиотека",
+      "category_id": 34,
+      "name": "Национальная библиотека Узбекистана",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": 10,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/crystal-avenue-362",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.208023,
+     41.391033
+    ]
+   },
+   "properties": {
+    "yu_id": 374,
+    "slug": "dior-mega-tower-374",
+    "name": "Dior Mega Tower",
+    "developer": "Dior Mega Tower",
+    "developer_id": 242,
+    "developer_phone": "+998 98 300 44 88",
+    "phone": "+998 98 300 44 88",
+    "telegram": "https://t.me/Diormegatower",
+    "district": "Ташкентский район",
+    "address": "Toshkent viloyati Fayzobod MFY, Keles yo’li ko’chasi, Oxunboboyev mostidan o’tganda chap tarafda",
+    "completion": "2026",
+    "completion_date": "2026-12-20",
+    "year": 2026,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 10,
+    "apartments_for_sale": null,
+    "price_m2": 10000000,
+    "price_min_m2": 10000000,
+    "room_mix": {
+     "2": 2,
+     "3": 1,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Туринский политехнический университет",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Беруний",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": 10,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/dior-mega-tower-374",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.308551,
      41.415847
     ]
@@ -13039,8 +15482,8 @@
     "apartments": 143,
     "floors": 9,
     "apartments_for_sale": null,
-    "price_m2": 9600000,
-    "price_min_m2": 6880000,
+    "price_m2": 10500000,
+    "price_min_m2": null,
     "room_mix": {
      "1": 5,
      "2": 9,
@@ -13211,6 +15654,128 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.482928,
+     41.285662
+    ]
+   },
+   "properties": {
+    "yu_id": 335,
+    "slug": "bayterak-335",
+    "name": "NRG-BI Bayterak",
+    "developer": "NRG-BI",
+    "developer_id": 200,
+    "developer_phone": "+998 78 120 13 60",
+    "phone": "+998 78 120 13 60",
+    "telegram": "https://t.me/nrgbi_official_bot",
+    "district": "Ташкентский район",
+    "address": "город Ташкент, Новый Ташкентский район, Махаллинский Сход Граждан Истикбол",
+    "completion": "2028",
+    "completion_date": "2028-02-15",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 13915826,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 2,
+     "3": 1,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": true,
+    "nearby": [
+     {
+      "category": "Библиотека",
+      "category_id": 34,
+      "name": "Национальная библиотека Узбекистана",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Университет “Низамий”",
+      "minutes": 3,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/bayterak-335",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.273942,
+     41.409741
+    ]
+   },
+   "properties": {
+    "yu_id": 330,
+    "slug": "niyat-residence-330",
+    "name": "Niyat Residence",
+    "developer": "Niyat Residence",
+    "developer_id": 206,
+    "developer_phone": "+998 94 888 88 40",
+    "phone": "+998 94 888 88 40",
+    "telegram": "",
+    "district": "Ташкентский район",
+    "address": "Toshkent tumani postdan 2 km kirganda",
+    "completion": "2027",
+    "completion_date": "2027-12-10",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 5,
+    "apartments_for_sale": null,
+    "price_m2": 8000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 2,
+     "2": 1,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Уч кахрамон",
+      "minutes": 8,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Юнусабад",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 8,
+    "declared_metro_min": 10,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/niyat-residence-330",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.169906,
      41.367146
     ]
@@ -13229,7 +15794,7 @@
     "completion": "2026",
     "completion_date": "2026-11-17",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 308,
     "floors": 12,
@@ -13349,6 +15914,74 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.2135,
+     41.3432
+    ]
+   },
+   "properties": {
+    "yu_id": 337,
+    "slug": "sohil-qasri-337",
+    "name": "Sohil qasri",
+    "developer": "Imarat Estate",
+    "developer_id": 210,
+    "developer_phone": "+998 70 113 33 33",
+    "phone": "+998 70 113 33 33",
+    "telegram": "",
+    "district": "Ташкентский район",
+    "address": "Toshkent tumani, Medgorodok ro'parasida",
+    "completion": "2028",
+    "completion_date": "2028-10-15",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 0,
+    "apartments_for_sale": null,
+    "price_m2": 9800000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 2,
+     "2": 2,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "EcoBazar Беруний",
+      "minutes": 8,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Беруни",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 8,
+    "declared_metro_min": 10,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/sohil-qasri-337",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.17873,
      41.379622
     ]
@@ -13376,7 +16009,7 @@
     "price_min_m2": null,
     "room_mix": {
      "1": 6,
-     "2": 5,
+     "2": 4,
      "3": 5
     },
     "is_commercial": false,
@@ -13423,6 +16056,74 @@
     "area": "область",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/sokin-hayot-156",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.33796,
+     41.20288
+    ]
+   },
+   "properties": {
+    "yu_id": 371,
+    "slug": "ostona-371",
+    "name": "Ostona",
+    "developer": "Vatan",
+    "developer_id": 239,
+    "developer_phone": "+998 55 515 01 00",
+    "phone": "+998 55 515 01 00",
+    "telegram": "https://t.me/vatan_chilla_sale",
+    "district": "Уртачирчикский район",
+    "address": "Qo'yliq katta bozori, Food City bozori",
+    "completion": "2027",
+    "completion_date": "2027-12-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 8,
+    "apartments_for_sale": null,
+    "price_m2": 9500000,
+    "price_min_m2": 9500000,
+    "room_mix": {
+     "1": 2,
+     "2": 7,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Метро",
+      "category_id": 1,
+      "name": "Куйлюк",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Куйлюк базар",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Торговый центр",
+      "category_id": 2,
+      "name": "Compass",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 5,
+    "declared_metro_min": 12,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/ostona-371",
     "coord_approx": false
    }
   },
@@ -13520,6 +16221,142 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.523809,
+     41.311889
+    ]
+   },
+   "properties": {
+    "yu_id": 334,
+    "slug": "niagara-residence-334",
+    "name": "Niagara Residence",
+    "developer": "Niagara Residence",
+    "developer_id": 208,
+    "developer_phone": "+998 55 517 17 17",
+    "phone": "+998 55 517 17 17",
+    "telegram": "https://t.me/niagara_residence",
+    "district": "Юкоричирчикский район",
+    "address": "Toshkent viloyati, Yuqorichirchiq tumani, Sohil boʻyi koʻchasi, 8-uy",
+    "completion": "2027",
+    "completion_date": "2027-03-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 68,
+    "floors": 5,
+    "apartments_for_sale": null,
+    "price_m2": 13000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 3,
+     "2": 8,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Министерство Юстиции",
+      "category_id": 26,
+      "name": "Хокимият Юкоричирчикского района",
+      "minutes": 3,
+      "on_foot": true
+     },
+     {
+      "category": "Мечеть",
+      "category_id": 9,
+      "name": "Мечеть Abu Hanifa",
+      "minutes": 5,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Дехканский рынок",
+      "minutes": 3,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 3,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/niagara-residence-334",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.531265,
+     41.315963
+    ]
+   },
+   "properties": {
+    "yu_id": 376,
+    "slug": "yangibozor-residence-376",
+    "name": "Yangibozor Residence",
+    "developer": "Bobur Shahzoda City",
+    "developer_id": 244,
+    "developer_phone": "+998 78 555 43 91",
+    "phone": "+998 78 555 43 91",
+    "telegram": "https://t.me/yangibozorresidenceonline",
+    "district": "Юкоричирчикский район",
+    "address": "Toshkent viloyati, Yuqori Chirchiq tumani, Marifat MFY",
+    "completion": "2026",
+    "completion_date": "2026-12-25",
+    "year": 2026,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 10500000,
+    "price_min_m2": 10500000,
+    "room_mix": {
+     "1": 4,
+     "2": 9,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Колледж",
+      "category_id": 21,
+      "name": "Техникум Юкоричирчикского района",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Банк",
+      "category_id": 23,
+      "name": "Халк Банки",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Министерство Юстиции",
+      "category_id": 26,
+      "name": "Хокимият Юкоричирчикского района",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/yangibozor-residence-376",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.076743,
      41.126249
     ]
@@ -13557,6 +16394,285 @@
     "area": "область",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/vertex-tawer-141",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.600839,
+     40.862432
+    ]
+   },
+   "properties": {
+    "yu_id": 338,
+    "slug": "baraka-premium-338",
+    "name": "Baraka Premium",
+    "developer": "Baraka Premium",
+    "developer_id": 211,
+    "developer_phone": "+998 50 158 88 00",
+    "phone": "+998 50 158 88 00",
+    "telegram": "https://t.me/baraka_premiumm",
+    "district": "г. Алмалык",
+    "address": "Toshkent viloyati, Olmaliq shahri",
+    "completion": "2028",
+    "completion_date": "2028-01-10",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 10,
+    "apartments_for_sale": null,
+    "price_m2": 5900000,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Дехканский рынок",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Fast Food",
+      "category_id": 25,
+      "name": "Sariq bola Pizza",
+      "minutes": 3,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/baraka-premium-338",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.069248,
+     41.00131
+    ]
+   },
+   "properties": {
+    "yu_id": 346,
+    "slug": "kuhisim-angren-346",
+    "name": "Kuhisim Angren",
+    "developer": "Kuhisim",
+    "developer_id": 219,
+    "developer_phone": "+998 50 072 57 27",
+    "phone": "+998 50 072 57 27",
+    "telegram": "https://t.me/Kuhisim",
+    "district": "г. Алмалык",
+    "address": "Angren sh. Baxt ko’chasi",
+    "completion": "2028",
+    "completion_date": "2028-08-10",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 9000000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 4,
+     "2": 2
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Банк",
+      "category_id": 23,
+      "name": "Халк Банки",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/kuhisim-angren-346",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.583127,
+     40.869846
+    ]
+   },
+   "properties": {
+    "yu_id": 385,
+    "slug": "olmaliq-premium-385",
+    "name": "Olmaliq Premium",
+    "developer": "Olmaliq Premium",
+    "developer_id": 253,
+    "developer_phone": "+998 98 577 11 13",
+    "phone": "+998 98 577 11 13",
+    "telegram": "https://t.me/Olmaliq_residence",
+    "district": "г. Алмалык",
+    "address": "Olmaliq shahri, Chulpon MFY hududi",
+    "completion": "2027",
+    "completion_date": "2027-09-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 8,
+    "apartments_for_sale": null,
+    "price_m2": 5500000,
+    "price_min_m2": 5500000,
+    "room_mix": {
+     "1": 3,
+     "2": 2,
+     "3": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/olmaliq-premium-385",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.60711,
+     40.845891
+    ]
+   },
+   "properties": {
+    "yu_id": 386,
+    "slug": "roxat-saroy-386",
+    "name": "Roxat Saroy",
+    "developer": "Roxat Saroy",
+    "developer_id": 254,
+    "developer_phone": "+998 33 504 44 44",
+    "phone": "+998 33 504 44 44",
+    "telegram": "https://t.me/Olamliq_RoxatSaroy",
+    "district": "г. Алмалык",
+    "address": "Olmaliq shahri 5/2",
+    "completion": "2028",
+    "completion_date": "2028-02-15",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 5500000,
+    "price_min_m2": 5500000,
+    "room_mix": {
+     "1": 3,
+     "2": 2,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Green Park",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Рынок Ойдин",
+      "minutes": 15,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 15,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/roxat-saroy-386",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.619621,
+     40.910374
+    ]
+   },
+   "properties": {
+    "yu_id": 336,
+    "slug": "ohangaron-avenue-336",
+    "name": "Ohangaron Avenue",
+    "developer": "Jabal Annur",
+    "developer_id": 209,
+    "developer_phone": "+998 99 581 44 44",
+    "phone": "+998 99 581 44 44",
+    "telegram": "https://t.me/Ohangaron_avenue_kattataqdimot",
+    "district": "г. Ангрен",
+    "address": "Toshkent viloyati, Angren shahri",
+    "completion": "2027",
+    "completion_date": "2027-10-26",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 7590000,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 1,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Дехканский рынок",
+      "minutes": 10,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/ohangaron-avenue-336",
     "coord_approx": false
    }
   },
@@ -13728,6 +16844,210 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.568555,
+     41.462928
+    ]
+   },
+   "properties": {
+    "yu_id": 378,
+    "slug": "chirchik-city-378",
+    "name": "Chirchik city",
+    "developer": "Horizon Building",
+    "developer_id": 246,
+    "developer_phone": "+998 88 433 99 99",
+    "phone": "+998 88 433 99 99",
+    "telegram": "https://t.me/chirchik_city_residence",
+    "district": "г. Чиpчик",
+    "address": "Toshkent viloyati Chirchiq shahri, Chirchiq City",
+    "completion": "2026",
+    "completion_date": "2026-12-25",
+    "year": 2026,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 10,
+    "apartments_for_sale": null,
+    "price_m2": 12000000,
+    "price_min_m2": 12000000,
+    "room_mix": {
+     "1": 1,
+     "2": 3,
+     "3": 2,
+     "4+": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Парк",
+      "category_id": 3,
+      "name": "Парк O'rmon",
+      "minutes": 7,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Чирчикский государственный педагогический университет",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Канал",
+      "category_id": 36,
+      "name": "Канал Чирчик",
+      "minutes": 20,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/chirchik-city-378",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.58105,
+     41.472984
+    ]
+   },
+   "properties": {
+    "yu_id": 339,
+    "slug": "chirchiq-markaz-339",
+    "name": "Chirchiq Markaz",
+    "developer": "Luch One Development",
+    "developer_id": 212,
+    "developer_phone": "+998 71 200 72 00",
+    "phone": "+998 71 200 72 00",
+    "telegram": "https://t.me/luchonedevelopment",
+    "district": "г. Чиpчик",
+    "address": "Toshkent viloyati, Chirchiq shahri, Madaniyat ko'chasi, 15",
+    "completion": "2027",
+    "completion_date": "2027-07-20",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 8,
+    "apartments_for_sale": null,
+    "price_m2": 7700000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 1,
+     "2": 1,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Makro",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Колледж",
+      "category_id": 21,
+      "name": "Чирчикский Олимпийский Спорт Колледж",
+      "minutes": 12,
+      "on_foot": true
+     },
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Дехканский рынок",
+      "minutes": 15,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 10,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/chirchiq-markaz-339",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.579475,
+     41.488152
+    ]
+   },
+   "properties": {
+    "yu_id": 377,
+    "slug": "chirchiq-towers-377",
+    "name": "Chirchiq towers",
+    "developer": "Meras Building",
+    "developer_id": 245,
+    "developer_phone": "+998 33 311 73 33",
+    "phone": "+998 33 311 73 33",
+    "telegram": "https://t.me/chirchiq_towers",
+    "district": "г. Чиpчик",
+    "address": "Chirchiq, 12, 1-mikrorayon",
+    "completion": "2027",
+    "completion_date": "2027-12-25",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 16,
+    "apartments_for_sale": null,
+    "price_m2": 7900000,
+    "price_min_m2": 7900000,
+    "room_mix": {
+     "1": 3,
+     "2": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Рынок",
+      "category_id": 12,
+      "name": "Базар Октябрь",
+      "minutes": 10,
+      "on_foot": true
+     },
+     {
+      "category": "Университет",
+      "category_id": 14,
+      "name": "Чирчикский государственный педагогический университет",
+      "minutes": 15,
+      "on_foot": true
+     },
+     {
+      "category": "Маркет",
+      "category_id": 6,
+      "name": "Korzinka",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/chirchiq-towers-377",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.619102,
      41.507911
     ]
@@ -13832,17 +17152,17 @@
     "phone": "+998 77 168 68 68",
     "telegram": "https://t.me/nh_chirchik",
     "district": "г. Чиpчик",
-    "address": "область Ташкент, район Чирчик, улица Амир Темур, дом 27",
+    "address": "Ташкентская область, район Чирчик, улица Амир Темур, дом 27",
     "completion": "2026",
     "completion_date": "2026-11-30",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 99,
     "floors": 10,
     "apartments_for_sale": null,
-    "price_m2": 6710000,
-    "price_min_m2": null,
+    "price_m2": 7200000,
+    "price_min_m2": 7200000,
     "room_mix": {
      "1": 6,
      "2": 13
@@ -13877,6 +17197,148 @@
     "area": "область",
     "source": "yangiuylar.uz",
     "url": "https://yangiuylar.uz/novostroyka/new-house-chirchiq-178",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.570188,
+     41.455792
+    ]
+   },
+   "properties": {
+    "yu_id": 383,
+    "slug": "yangi-chirchiq-383",
+    "name": "Yangi Chirchiq",
+    "developer": "Yangi Chirchiq",
+    "developer_id": 251,
+    "developer_phone": "+998 78 122 44 22",
+    "phone": "+998 78 122 44 22",
+    "telegram": "https://t.me/yangi_chirchiq",
+    "district": "г. Чиpчик",
+    "address": "Chirchiq shahri, Navbahor ko‘chasi.",
+    "completion": "2027",
+    "completion_date": "2027-12-21",
+    "year": 2027,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 6,
+    "apartments_for_sale": null,
+    "price_m2": 6000000,
+    "price_min_m2": 6000000,
+    "room_mix": {
+     "1": 1,
+     "3": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/yangi-chirchiq-383",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.625184,
+     40.912805
+    ]
+   },
+   "properties": {
+    "yu_id": 341,
+    "slug": "billur-houses-341",
+    "name": "Billur Houses",
+    "developer": "Billur Houses",
+    "developer_id": 214,
+    "developer_phone": "+998 77 767 22 27",
+    "phone": "+998 77 767 22 27",
+    "telegram": "https://t.me/billurhouse",
+    "district": "г.Ахангаран",
+    "address": "Ташкентская область, Ахангаран, 4-й микрорайон",
+    "completion": "2028",
+    "completion_date": "2028-12-10",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 0,
+    "floors": 6,
+    "apartments_for_sale": null,
+    "price_m2": 4500000,
+    "price_min_m2": null,
+    "room_mix": {
+     "2": 1
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [
+     {
+      "category": "Базар",
+      "category_id": 4,
+      "name": "Дехканский рынок",
+      "minutes": 7,
+      "on_foot": true
+     }
+    ],
+    "declared_retail_min": 7,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/billur-houses-341",
+    "coord_approx": false
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.34081,
+     41.02542
+    ]
+   },
+   "properties": {
+    "yu_id": 343,
+    "slug": "manzil-nurafshon-343",
+    "name": "Manzil Nurafshon",
+    "developer": "Manzil Development",
+    "developer_id": 216,
+    "developer_phone": "+998 71 500 80 88",
+    "phone": "+998 71 500 80 88",
+    "telegram": "https://t.me/manzil_development",
+    "district": "г.Нурафшан",
+    "address": "Toshkent viloyati, Nurafshon shahri, Obod MFY, Do’stlik ko’chasi 75",
+    "completion": "2028",
+    "completion_date": "2028-10-10",
+    "year": 2028,
+    "status": "building",
+    "recent": true,
+    "apartments": 200,
+    "floors": 9,
+    "apartments_for_sale": null,
+    "price_m2": 7800000,
+    "price_min_m2": null,
+    "room_mix": {
+     "1": 3,
+     "2": 3
+    },
+    "is_commercial": false,
+    "verified": false,
+    "nearby": [],
+    "declared_retail_min": null,
+    "declared_metro_min": null,
+    "area": "область",
+    "source": "yangiuylar.uz",
+    "url": "https://yangiuylar.uz/novostroyka/manzil-nurafshon-343",
     "coord_approx": false
    }
   },
@@ -13985,7 +17447,7 @@
     "price_m2": 5800000,
     "price_min_m2": null,
     "room_mix": {
-     "1": 4,
+     "1": 5,
      "2": 3,
      "3": 2
     },
@@ -14052,7 +17514,7 @@
     "completion": "2026",
     "completion_date": "2026-12-01",
     "year": 2026,
-    "status": "building",
+    "status": "done",
     "recent": true,
     "apartments": 105,
     "floors": 5,
@@ -14206,7 +17668,7 @@
     "apartments": 798,
     "floors": 10,
     "apartments_for_sale": null,
-    "price_m2": 7100000,
+    "price_m2": 8200000,
     "price_min_m2": 7100000,
     "room_mix": {
      "2": 3,
@@ -14376,7 +17838,7 @@
     "apartments": 535,
     "floors": 12,
     "apartments_for_sale": null,
-    "price_m2": 7900000,
+    "price_m2": 8500000,
     "price_min_m2": null,
     "room_mix": {
      "1": 4,
