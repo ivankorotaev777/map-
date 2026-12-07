@@ -43,7 +43,13 @@ rows = sorted((round(f['properties']['lat'], 4), round(f['properties']['lng'], 4
 print(g.get('fetched'), len(rows), hashlib.md5(json.dumps(rows).encode()).hexdigest())"
 }
 read -r OLD_DATE OLD_N OLD_HASH <<<"$(zones_key)"
-if [ "$OLD_DATE" = "$TODAY" ]; then echo "zones already refreshed today ($OLD_N) — nothing to do"; exit 0; fi
+# `touch ~/.pvz-map-ozon/force` makes the next run fetch even if today's zones are in (for testing).
+FORCE=0; [ -e "$HOME_DIR/force" ] && { FORCE=1; rm -f "$HOME_DIR/force"; }
+if [ "$OLD_DATE" = "$TODAY" ] && [ "$FORCE" = "0" ]; then echo "zones already refreshed today ($OLD_N) — nothing to do"; exit 0; fi
+
+# Check up front that this job is allowed to publish — otherwise ten minutes of downloading
+# would end in a refused push.
+git push --dry-run --quiet origin HEAD:main || { echo "no permission to push to GitHub from this job — run 'gh auth login' and 'gh auth setup-git'"; exit 1; }
 
 # Playwright lives next to the repo copy, not inside it, so the copy stays clean.
 if [ ! -d "$HOME_DIR/node_modules/playwright" ]; then
