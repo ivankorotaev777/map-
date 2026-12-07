@@ -35,6 +35,12 @@ if not uzum_population:
 # Maps agree, 1 = marketplace site only, 2 = Yandex Maps only.
 MP_PATH = os.path.join(os.path.dirname(__file__), '..', 'data', 'marketplace_pvz.json')
 marketplace_pvz = json.load(open(MP_PATH)) if os.path.exists(MP_PATH) else {'brands': {}}
+# A brand whose source failed on the last refresh keeps its older list; say so wherever the
+# date is shown instead of passing two-month-old points off as fresh.
+_MP_STALE = marketplace_pvz.get('stale') or {}
+MP_DATE_TEXT = (marketplace_pvz.get('fetched') or '—') + ''.join(
+    f" ({ {'ozon': 'Ozon', 'wb': 'Wildberries', 'ym': 'Яндекс Маркет'}.get(k, k)} — на {d}, источник не ответил)"
+    for k, d in _MP_STALE.items())
 print("Competitor PVZ: " + ", ".join(f"{k}={len(v)}" for k, v in marketplace_pvz['brands'].items()))
 
 # Points of attraction from OpenStreetMap (scripts/fetch_poi.py): markets, supermarkets,
@@ -2193,7 +2199,7 @@ print(f"POI: {len(poi_compact)} points {poi_counts}, "
       f"chain supermarkets {sum(1 for x in poi_compact if x[3])}")
 
 html_doc = html_doc.replace('__MARKETPLACE_PVZ__', json.dumps(marketplace_pvz['brands'], ensure_ascii=False, separators=(',', ':')))
-html_doc = html_doc.replace('__MP_DATE__', marketplace_pvz.get('fetched', '—'))
+html_doc = html_doc.replace('__MP_DATE__', MP_DATE_TEXT)
 html_doc = html_doc.replace('__OZON_ZONES__', json.dumps(ozon_zones.get('features', []), ensure_ascii=False, separators=(',', ':')))
 html_doc = html_doc.replace('__OZON_ZONES_DATE__', ozon_zones.get('fetched', '—'))
 print(f"Ozon support zones: {len(ozon_zones.get('features', []))}")
@@ -3057,7 +3063,7 @@ with open(GAP_CSV_PATH, 'w', encoding='utf-8-sig', newline='') as _f:
             r['uzum_m'], r['uzum_1km'],
             _ZONE_RU[z['own']],
             (f"да: {z['rec_m']} м" if z['rec_m'] is not None and z['rec_m'] <= GAP_UZUM_MIN_M else 'нет'),
-            marketplace_pvz.get('fetched') or '—',
+            MP_DATE_TEXT,
         ])
 print(f"  wrote {os.path.relpath(GAP_CSV_PATH)} ({os.path.getsize(GAP_CSV_PATH)//1024} KB)")
 write_xlsx(GAP_CSV_PATH, GAP_XLSX_PATH, "Конкуренты без Uzum", {

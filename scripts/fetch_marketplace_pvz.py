@@ -31,7 +31,12 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 YANDEX_CHAINS = {
     'ozon': ('ozon', '100688546620'),
     'wb':   ('wildberries', '113208944148'),
-    'ym':   ('market_yandex_go', '190177870270'),
+    # UNRESOLVED since 2026-12-07: Yandex re-filed its Market points under this worldwide
+    # chain; the old Uzbekistan-only page (market_yandex_go/190177870270) now opens empty.
+    # The new page answers with branches near the visitor's own network location (it returned
+    # Novosibirsk) and ignores ll / bbox / the region cookie, so no Tashkent point comes back
+    # and main() keeps the previous list (see `stale` in the output file).
+    'ym':   ('yandeks_market', '139722281119'),
 }
 SAME_POINT_M = 120   # a site point and a Yandex point closer than this are the same desk
 # Map centres for the Yandex sweep: a 7×7 grid over the city, ~4 km apart.
@@ -144,7 +149,8 @@ def main():
         print("⚠️  no data/ozon_site_points.json — run scripts/fetch_ozon_site.js first", file=sys.stderr)
     sites = {'ozon': ozon_site, 'wb': fetch_wb_site(), 'ym': []}
 
-    brands = {}
+    previous = json.load(open(OUT)).get('brands', {}) if os.path.exists(OUT) else {}
+    brands, stale = {}, []
     for key, (slug, cid) in YANDEX_CHAINS.items():
         site = [p for p in sites[key] if in_city(p)]
         yx = [p for p in fetch_yandex_chain(slug, cid) if in_city(p)]
@@ -152,11 +158,23 @@ def main():
         both = sum(r[3] == 3 for r in rows)
         print(f"  {key}: site {len(site)}, Yandex {len(yx)} → {len(rows)} points "
               f"(both {both}, site only {sum(r[3] == 1 for r in rows)}, Yandex only {sum(r[3] == 2 for r in rows)})")
+        # A brand that had points last time and has none now has not left the city — the
+        # source broke (a chain page moved, a site list failed). Keep the last good list
+        # rather than wiping the brand off the map, and say so loudly.
+        if not rows and previous.get(key):
+            print(f"⚠️  {key}: nothing came back, keeping the previous {len(previous[key])} points",
+                  file=sys.stderr)
+            rows, stale = previous[key], stale + [key]
         brands[key] = rows
 
-    json.dump({'fetched': time.strftime('%Y-%m-%d'), 'brands': brands},
+    # `stale`: brands whose list is older than `fetched`, with the date it really dates from.
+    was = json.load(open(OUT)) if os.path.exists(OUT) else {}
+    stale_dates = {k: was.get('stale', {}).get(k) or was.get('fetched') for k in stale}
+    json.dump({'fetched': time.strftime('%Y-%m-%d'), 'brands': brands, 'stale': stale_dates},
               open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(f"→ {OUT}")
+    if stale:
+        sys.exit(f"Not refreshed (old data kept): {', '.join(stale)}")
 
 
 if __name__ == '__main__':

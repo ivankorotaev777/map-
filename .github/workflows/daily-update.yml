@@ -79,6 +79,10 @@ jobs:
                     data/zhk_registry.csv data/zhk_registry.xlsx \
                     data/competitor_gaps.csv data/competitor_gaps.xlsx
             git commit -m "🤖 Auto-update map: $(date -u +%Y-%m-%d)"
+            # The Ozon zones are refreshed from a Mac (scripts/refresh_ozon_local.sh) and can
+            # land while this job is running. That touches only data/ozon_zones.geojson, which
+            # this job never commits, so replaying our commit on top is always clean.
+            git pull --rebase origin main
             git push
             echo "✅ Pushed updated map"
           fi
