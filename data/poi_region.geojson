@@ -17342,6 +17342,24 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     69.212958,
+     41.290016
+    ]
+   },
+   "properties": {
+    "type": "supermarket",
+    "name": "МИНИ МАРКЕТ",
+    "brand": "",
+    "chain": false,
+    "osm_id": "14530830202",
+    "area": "город"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      69.466674,
      40.957599
     ]
